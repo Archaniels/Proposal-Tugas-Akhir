@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>[#CLU-9] Meeting 3: Technical Meeting with Pak Indra [05/10/2026]</title>
+    <meta http-equiv="Content-Type" Content="application/vnd.ms-word; charset=UTF-8">
+        <style type="text/css">
+
+.tableBorder, .grid
+{
+    background-color: #fff;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tableBorder td, .grid td
+{
+    vertical-align: top;
+    padding: 2px;
+    border: 1px solid #ccc;
+}
+
+.noPadding
+{
+    padding: 0 !important;
+}
+
+h3 .subText
+{
+    font-size: 60%;
+    font-weight: normal;
+}
+
+.tabLabel
+{
+    font-weight: bold;
+    border: 1px solid #ccc;
+    border-bottom:none;
+    padding: 2px;
+    display: inline;
+}
+
+td.blank
+{
+    padding: 0;
+    margin: 0;
+}
+
+.blank td
+{
+    border: none;
+}
+
+#descriptionArea
+{
+    margin: 0;
+    padding: 2px;
+    border: 1px solid #ccc;
+}
+
+hr
+{
+    border-top:1px solid #aaa;
+}
+
+hr.fullcontent
+{
+  height: 15px;
+  padding: 10px 0;
+  background: #fff url('https://coexlancasteruniversity.atlassian.net/images/icons/hr.gif') no-repeat scroll center;
+}
+
+</style>
+
+</head>
+<body>
+
+<table class="tableBorder" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" width="100%" colspan="2" valign="top">
+                            <h3 class="formtitle">
+                        [CLU-9]&nbsp;<a href="https://coexlancasteruniversity.atlassian.net/browse/CLU-9">Meeting 3: Technical Meeting with Pak Indra [05/10/2026]</a>
+            <span class="subText">
+               Created: 05/Oct/26                   &nbsp;Updated: 21/Nov/26
+
+                                    &nbsp;Due: 05/Oct/26
+                                                    &nbsp;Resolved: 05/Oct/26
+                            </span>
+            </h3>
+        </td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Status:</b></td>
+        <td width="80%">Persistent</td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Project:</b></td>
+        <td width="80%"><a href="https://coexlancasteruniversity.atlassian.net/secure/BrowseProject.jspa?id=10001">CoE x Lancaster University</a></td>
+    </tr>
+
+        <tr>
+            <td><b>Components:</b></td>
+            <td>
+                            None
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Affects versions:</b></td>
+            <td>
+                            None
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Fix versions:</b></td>
+            <td>
+                            None
+                </td>
+    </tr>
+    
+    
+    </table>
+
+<br />
+<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" valign="top" width="20%">
+            <b>Type:</b>
+        </td>
+        <td bgcolor="#ffffff" valign="top"  width="30%" >
+            Meeting
+        </td>
+
+                    <td bgcolor="#f0f0f0">
+                <b>Priority:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap>
+                Medium
+            </td>
+            </tr>
+    <tr>
+                        <td bgcolor="#f0f0f0" valign="top" width="20%">
+                <b>Reporter:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top"  width="30%" >
+                                        
+                
+        
+            <a class="user-hover" rel="712020:b1874da5-4d5c-4541-b20f-4c58d1006f01"
+                id="word_reporter_712020:b1874da5-4d5c-4541-b20f-4c58d1006f01"
+                href="https://coexlancasteruniversity.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Ab1874da5-4d5c-4541-b20f-4c58d1006f01">
+                    Daniyal Arshaq Sudrajat
+                </a>
+
+                            </td>
+        
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Assignee:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap  width="30%" >
+                                        
+                
+        
+            <a class="user-hover" rel="712020:68d75bcf-a085-4ca8-b2a3-efd04d9db1dc"
+                id="word_assignee_712020:68d75bcf-a085-4ca8-b2a3-efd04d9db1dc"
+                href="https://coexlancasteruniversity.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3A68d75bcf-a085-4ca8-b2a3-efd04d9db1dc">
+                    Aslam Rizky Fadillah
+                </a>
+
+                            </td>
+            </tr>
+    	<tr>
+		<td bgcolor="#f0f0f0" width="20%">
+			<b>Resolution:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+                            Done
+                    </td>
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Votes:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+                0
+            </td>
+        
+    </tr>
+    
+        <tr>
+        <td bgcolor="#f0f0f0" width="20%">
+            <b>Labels:</b>
+        </td>
+        <td id="labels-10052-value" class="value" bgcolor="#ffffff" valign="top" colspan="3" nowrap>
+                            Meeting                    </td>
+    </tr>
+    
+    	<tr>
+        		<td bgcolor="#f0f0f0" width="20%"><b>Remaining Estimate:</b></td>
+        <td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Not Specified
+            		</td>
+    </tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Time Spent:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Not Specified
+            		</td>
+	</tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Original estimate:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Not Specified
+            		</td>
+    </tr>
+    
+    </table>
+
+
+
+    <br />
+
+    	<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+            
+
+        
+    
+
+
+    
+                        <tr>
+                <td bgcolor="#f0f0f0" width="20%" valign="top"><b>Rank:</b></td>
+                <td id="customfield_10019-10052-value" class="value" bgcolor="#ffffff" width="80%">      0|i0003q:
+  </td>
+            </tr>
+                                <tr>
+                <td bgcolor="#f0f0f0" width="20%" valign="top"><b>Start date:</b></td>
+                <td id="customfield_10015-10052-value" class="value" bgcolor="#ffffff" width="80%">          <span title="05/Oct/26"><time datetime="2026-10-05">05/Oct/26</time></span>
+    </td>
+            </tr>
+                                <tr>
+                <td bgcolor="#f0f0f0" width="20%" valign="top"><b>Additional Assignees:</b></td>
+                <td id="customfield_10043-10052-value" class="value" bgcolor="#ffffff" width="80%"><div class="shorten" id="customfield_10043-field">
+                        <span class="tinylink">        <span class="user-hover" rel="eba002ed-61cb-4791-8d6d-3edbdbc3fa44" id="multiuser_cf_eba002ed-61cb-4791-8d6d-3edbdbc3fa44">Daniyal Arshaq Sudrajat</span></span>,                                 <span class="tinylink">        <span class="user-hover" rel="ug:07033f1e-5709-414d-92d8-f4efd63f2929" id="multiuser_cf_ug:07033f1e-5709-414d-92d8-f4efd63f2929">Deru Khairan Djuharianto</span></span>,                                 <span class="tinylink">        <span class="user-hover" rel="ug:1eb5f882-1b2f-4cf9-bbcb-d00156221d59" id="multiuser_cf_ug:1eb5f882-1b2f-4cf9-bbcb-d00156221d59">Rakha Fatih</span></span>,                                 <span class="tinylink">        <span class="user-hover" rel="ug:194b245f-fd53-439b-a10a-0ac42d1b1c5c" id="multiuser_cf_ug:194b245f-fd53-439b-a10a-0ac42d1b1c5c">Tahta Account</span></span>            </div>
+</td>
+            </tr>
+            </table>
+
+    <br/>
+
+    <table cellpadding="2" cellspacing="0" border="0" width="100%" align="center">
+    <tr>
+        <td bgcolor="#bbbbbb" width="1%" nowrap align="center">
+            &nbsp;<font color="#ffffff"><b>Description</b></font>&nbsp;
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    </table>
+
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td id="descriptionArea">
+            <p>Notulensi Rapat Teknikal: Pengembangan Website Ideahub</p>
+
+
+<p>Agenda: Penyelarasan teknis, alur kerja (workflow), pembagian tugas, dan pedoman pengembangan website Ideahub (Platform pencarian kampus ramah penyandang disabilitas pertama di Indonesia).</p>
+
+<ol>
+	<li><b>Arsitektur &amp; Tech Stack</b></li>
+</ol>
+
+
+<ul>
+	<li>Struktur Proyek: Monolithic (Frontend dan Backend tidak terpisah). Pengembangan API tidak berubah.</li>
+	<li>Framework: Laravel.</li>
+	<li>Frontend (FE): Dikontrol oleh panduan UI/UX. Tidak murni menggunakan JavaScript; menggunakan Vite untuk kompilasi UI.</li>
+	<li>Admin Panel: Menggunakan Livewire secara keseluruhan.</li>
+	<li>Deployment &amp; Server: Menggunakan Docker pada layanan shared-hosting (Hpanel/Hostinger). Meskipun shared-hosting, sistem akan disimulasikan agar menyerupai CI/CD oleh Pak Indra.</li>
+</ul>
+
+
+<p><b>2. Alur Kerja Git &amp; Deployment (Sangat Penting)</b><br/>
+Untuk mencegah downtime pada domain utama, seluruh tim wajib mematuhi alur version control berikut:</p>
+<ul>
+	<li>Struktur Branch &amp; Domain:</li>
+	<li>Branch BE \rightarrow Terhubung ke subdomain testing/staging: <a href="http://CICDtest.i-deahub.org" title="smart-link" class="external-link" rel="nofollow noreferrer">http://CICDtest.i-deahub.org</a></li>
+	<li>Branch main \rightarrow Terhubung ke domain utama Ideahub.</li>
+	<li>Aturan Commit &amp; Push:</li>
+	<li>DILARANG KERAS melakukan commit/push langsung ke branch main.</li>
+	<li>Setiap pengerjaan fitur (Fullstack) dipush ke branch BE. Jika membuat branch baru (hasil clone dari BE), wajib melakukan Pull Request (PR) dan merge ke branch BE terlebih dahulu.</li>
+	<li>Alur Pengujian (QA) &amp; Merge:</li>
+	<li>Developer commit/push ke branch BE.</li>
+	<li>QA melakukan testing di subdomain CICDtest. Pada tahap ini, pastikan fitur yang baru diedit berjalan dengan baik.</li>
+	<li>Jika QA menyatakan "OK", fitur siap dinaikkan ke main. Sebelum di-merge ke main, QA wajib memastikan seluruh fungsi website berjalan normal tanpa bug.</li>
+	<li>Tentukan PIC yang bertanggung jawab mengeksekusi PR dan Merge Request dari BE ke main di GitHub.</li>
+	<li>Setelah proses selesai, QA memverifikasi ulang bahwa website utama Ideahub telah ter-update dengan aman.</li>
+	<li>Proses Push via Hpanel (Hostinger):</li>
+	<li>Akses file manager, database, dan SSH ada di Hpanel (link dan password akan menyusul).</li>
+	<li>Untuk push dari local ke domain CICD, gunakan perintah SSH: git push hpanel be. Sistem akan otomatis menjalankan migration dan deployment.</li>
+</ul>
+
+
+<p><b>3. Pembagian Tugas &amp; Tanggung Jawab</b><br/>
+A. Tim Developer (Fullstack / FE &amp; BE)</p>
+<ul>
+	<li>Mempelajari codebase dan memahami alur kerja serta aturan yang ditetapkan.</li>
+	<li>Karena struktur monolithic, FE dan BE disatukan (Fullstack) untuk setiap fitur guna memudahkan pengerjaan.</li>
+	<li>Penggunaan AI: Jika menggunakan AI tools, pastikan AI diberikan konteks codebase dan stack secara menyeluruh terlebih dahulu, mengingat kompleksitas kode website saat ini.</li>
+	<li>Menyerahkan username GitHub kepada Pak Indra setelah rapat ini.</li>
+	<li>Menunggu dan mempelajari dokumentasi teknis yang akan dibuat oleh Pak Indra.<br/>
+B. System Analyst (SA)</li>
+	<li>Alur Fitur: Mendata (list) seluruh fitur \rightarrow Meminta Approval dari tim dan Dosen Pembimbing (Dosbing) \rightarrow Dieksekusi oleh tim Dev.</li>
+	<li>Manajemen Proyek (Jira): Proses development menggunakan metode Sprint. Setiap task di Jira harus memiliki Judul, Deskripsi, Tenggat Waktu (Deadline), PIC, Scope, dan Acceptance Criteria yang sangat jelas. Seluruh perubahan harus tercatat.</li>
+	<li>Penanganan Data ULD (Unit Layanan Disabilitas):</li>
+	<li>Issue: Terdapat ketidakcocokan (data hilang/tidak match) saat migrasi data dari website lama ke baru. Sistem lama menggunakan data binary (Ada/Tidak Ada ULD), sedangkan sistem baru membutuhkan detail spesifik (Nama lembaga, slogan, email, no. WA, alamat). Akibatnya, kampus yang sebenarnya memiliki ULD tercatat "Tidak Ada" di sistem baru karena detailnya kosong.</li>
+	<li>Action: SA wajib mengecek ulang data ULD masing-masing kampus. Jika data sudah tersedia, lakukan pembaruan di dashboard Livewire.</li>
+	<li>Action: Berkolaborasi dengan Kak Siska dan menanyakan ke pihak mitra mengenai PIC yang bertanggung jawab melengkapi detail data ULD ini.<br/>
+C. UI/UX Designer</li>
+	<li>Fokus Pengerjaan: Halaman Publik (Public Pages) terlebih dahulu (Halaman Pencarian Kampus khususnya Filter, Detail Kampus, Berita, dan Tentang Kami).</li>
+	<li>Batasan Desain: Color palette dan Design System TIDAK BOLEH diubah.</li>
+	<li>Fleksibilitas: Hierarki informasi pengguna, arsitektur informasi, dan tata letak (layout) boleh diubah dan ditingkatkan (enhance).</li>
+	<li>Kepatuhan Aksesibilitas (Wajib): UI/UX wajib membaca dan menerapkan standar WCAG (Web Content Accessibility Guidelines). Titik berat desain saat ini adalah memastikan seluruh halaman mematuhi standar aksesibilitas (ukuran font minimal, padding, spacing, rasio kontras, dll).<br/>
+D. Quality Assurance (QA)</li>
+	<li>Melakukan inspeksi (inspect) terhadap setiap commit/push di branch BE.</li>
+	<li>Memastikan tidak ada regresi atau fungsi yang rusak (broken) sebelum dan sesudah merge ke main.</li>
+</ul>
+
+
+<p><b>4. Tindak Lanjut (Action Items)</b></p>
+<ul>
+	<li>Pak Indra: Menyusun dan membagikan Dokumentasi Teknis (setup CI/CD, link Hpanel, password SSH).</li>
+	<li>Seluruh Anggota Tim: Menyerahkan akun GitHub masing-masing ke Pak Indra segera.</li>
+	<li>UI/UX: Mulai mempelajari pedoman WCAG sebelum mendesain ulang layout.</li>
+	<li>SA: Menyiapkan Jira board dan berkoordinasi dengan Kak Siska terkait data ULD.</li>
+	<li>Komunikasi: Jika terdapat kendala teknis atau kebutuhan blocker, segera diskusikan di grup yang berisi Dosen Pembimbing dan Mitra agar cepat tertangani.</li>
+</ul>
+
+            <br/>
+        </td>
+    </tr>
+    </table>
+
+    <br/>
+
+    <table cellpadding="2" cellspacing="0" border="0" width="100%" align="center">
+    <tr>
+        <td bgcolor="#bbbbbb" width="1%" nowrap align="center">
+            &nbsp;<font color="#ffffff"><b>Comments</b></font>&nbsp;
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    </table>
+
+    <table cellpadding="0" cellspacing="0" border="0" width="100%" class="grid" style="margin: 0;">
+                <tr id="comment-header-10000"><td bgcolor="#f0f0f0">
+            Comment by  
+                                                    
+                
+        
+            <a class="user-hover" rel="712020:68d75bcf-a085-4ca8-b2a3-efd04d9db1dc"
+                id="word_commented_712020:68d75bcf-a085-4ca8-b2a3-efd04d9db1dc"
+                href="https://coexlancasteruniversity.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3A68d75bcf-a085-4ca8-b2a3-efd04d9db1dc">
+                    Aslam Rizky Fadillah
+                </a>
+
+                                        <font size="-2">
+            [
+                <font color="#336699">05/Oct/26</font>
+
+                            ]
+            </font>
+
+        </td></tr>
+        <tr id="comment-body-10000"><td bgcolor="#ffffff">
+            <p>Record teams : <a href="https://teams.microsoft.com/l/meetingrecap?driveId=b%21YezPPIBoHU-Zvlm6XY4XYGecHKGb2MlHl9x3YpJGavINgbUO9kn8SbsZHwySL2dn&amp;driveItemId=01NGWSCHD5B6ANFNUF4BHLCKA4CSHBG4ID&amp;sitePath=https%3A%2F%2Ftelkomuniversityofficial-my.sharepoint.com%2F%3Av%3A%2Fg%2Fpersonal%2Faslamrf_student_telkomuniversity_ac_id%2FIQB9D4DStoXgTrEoHBSOE3EDAbPmeO3u2wJGvWk_UJ357NA&amp;fileUrl=https%3A%2F%2Ftelkomuniversityofficial-my.sharepoint.com%2Fpersonal%2Faslamrf_student_telkomuniversity_ac_id%2FDocuments%2FRekaman%2FRapat+Capstone+With+Pak+Indra-20261005_150717-Rekaman+Rapat.mp4%3Fweb%3D1&amp;iCalUid=040000008200E00074C5B7101A82E00800000000A137ACEA9354DD0100000000000000001000000064780715D8804C4DA95DB122086F3421&amp;threadId=19%3Ameeting_YjUzNjkyODYtYmViNi00YWFkLWFkMjItNTQ0MGFmODdhZTM1%40thread.v2&amp;organizerId=1afdac92-c6a6-490f-a845-2dcb672e96b0&amp;tenantId=90affe0f-c2a3-4108-bb98-6ceb4e94ef15&amp;callId=3037bd30-bfaf-41e8-a759-7f85b44b65e6&amp;threadType=Meeting&amp;meetingType=Scheduled&amp;subType=RecapSharingLink_RecapCore&amp;recapType=RecordingAndTranscript" title="smart-link" class="external-link" rel="nofollow noreferrer">https://teams.microsoft.com/l/meetingrecap?driveId=b%21YezPPIBoHU-Zvlm6XY4XYGecHKGb2MlHl9x3YpJGavINgbUO9kn8SbsZHwySL2dn&amp;driveItemId=01NGWSCHD5B6ANFNUF4BHLCKA4CSHBG4ID&amp;sitePath=https%3A%2F%2Ftelkomuniversityofficial-my.sharepoint.com%2F%3Av%3A%2Fg%2Fpersonal%2Faslamrf_student_telkomuniversity_ac_id%2FIQB9D4DStoXgTrEoHBSOE3EDAbPmeO3u2wJGvWk_UJ357NA&amp;fileUrl=https%3A%2F%2Ftelkomuniversityofficial-my.sharepoint.com%2Fpersonal%2Faslamrf_student_telkomuniversity_ac_id%2FDocuments%2FRekaman%2FRapat+Capstone+With+Pak+Indra-20261005_150717-Rekaman+Rapat.mp4%3Fweb%3D1&amp;iCalUid=040000008200E00074C5B7101A82E00800000000A137ACEA9354DD0100000000000000001000000064780715D8804C4DA95DB122086F3421&amp;threadId=19%3Ameeting_YjUzNjkyODYtYmViNi00YWFkLWFkMjItNTQ0MGFmODdhZTM1%40thread.v2&amp;organizerId=1afdac92-c6a6-490f-a845-2dcb672e96b0&amp;tenantId=90affe0f-c2a3-4108-bb98-6ceb4e94ef15&amp;callId=3037bd30-bfaf-41e8-a759-7f85b44b65e6&amp;threadType=Meeting&amp;meetingType=Scheduled&amp;subType=RecapSharingLink_RecapCore&amp;recapType=RecordingAndTranscript</a></p>
+        </td></tr>
+            </table>
+Generated at Fri Dec 04 15:14:11 UTC 2026 by Daniyal Arshaq Sudrajat using Jira 1001.0.0-SNAPSHOT#100298-rev:46831ff5698f6e11eac9cb4841e4f2b84df2f950.
+
+</body>
+</html>

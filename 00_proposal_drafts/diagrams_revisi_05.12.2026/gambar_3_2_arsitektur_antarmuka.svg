@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 650" width="1040" height="650">
+  <defs>
+    <marker id="a32" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect width="1040" height="650" fill="#ffffff"/>
+
+  <!-- Top Actor Block -->
+  <rect x="120" y="20" width="800" height="58" rx="8" fill="#1e293b" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="520" y="46" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">Pengguna Lintas 6 Ragam Disabilitas &amp; 4 Peran</text>
+  <text x="520" y="66" text-anchor="middle" font-size="12.2" fill="#cbd5e1">Tunanetra (SRU) • Low Vision • Buta Warna (CVD) • Tuli (DHH) • Motorik • Kognitif | Calon Mhs, Wali, Umum, Kampus</text>
+
+  <!-- Arrows down to dual Lapisan 1 -->
+  <line x1="310" y1="78" x2="310" y2="118" stroke="#334155" stroke-width="1.8" marker-end="url(#a32)"/>
+  <line x1="750" y1="78" x2="750" y2="118" stroke="#334155" stroke-width="1.8" marker-end="url(#a32)"/>
+
+  <!-- Lapisan 1 Container -->
+  <rect x="34" y="122" width="972" height="128" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8"/>
+  <text x="520" y="145" text-anchor="middle" font-size="13.8" font-weight="700" fill="#1e3a8a">Lapisan 1: Antarmuka Adaptasi Non-Destruktif &amp; Akses Lintas Situs</text>
+
+  <!-- Lapisan 1A: Website Navbar -->
+  <rect x="52" y="158" width="460" height="78" rx="6" fill="#ffffff" stroke="#3b82f6" stroke-width="1.4"/>
+  <text x="282" y="180" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Kanal Website IDEA Hub (Bawaan di Navbar)</text>
+  <text x="282" y="201" text-anchor="middle" font-size="12" fill="#334155">Onboarding 4 Peran • Kontrol Bahasa ID/EN (atribut lang)</text>
+  <text x="282" y="220" text-anchor="middle" font-size="12" fill="#334155">Panel Preferensi 6 Preset Cepat + Kontrol Granular + Reset 1-Klik</text>
+
+  <!-- Lapisan 1B: Browser Extension -->
+  <rect x="528" y="158" width="460" height="78" rx="6" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.8"/>
+  <text x="758" y="180" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a">Kanal Ekstensi Peramban Aksesibilitas IDEA (Lintas Situs)</text>
+  <text x="758" y="201" text-anchor="middle" font-size="12" fill="#334155">Trigger Non-Intrusif (SC 2.4.11) • Popover/Side-Panel • Palet CVD</text>
+  <text x="758" y="220" text-anchor="middle" font-size="12" fill="#334155">Kontrol Kecepatan TTS • Sinkronisasi Profil • Reset 1-Klik (Non-Destruktif)</text>
+
+  <!-- Arrow L1 -> L2 -->
+  <line x1="520" y1="250" x2="520" y2="288" stroke="#334155" stroke-width="1.8" marker-end="url(#a32)"/>
+
+  <!-- Lapisan 2: Shared Inclusive Design System -->
+  <rect x="34" y="292" width="972" height="96" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.8"/>
+  <text x="520" y="319" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Lapisan 2: Inclusive Design System Terpadu — WCAG 2.2 Level AA (Accessibility by Design)</text>
+  <text x="520" y="344" text-anchor="middle" font-size="12.8" fill="#334155">Figma Variables (Menjaga Palet Identitas IDEA Hub • Kalibrasi Kontras Teks ≥ 4,5:1 &amp; Non-Teks ≥ 3:1 • Penanda Non-Warna Tunggal)</text>
+  <text x="520" y="367" text-anchor="middle" font-size="12.8" fill="#334155">Target Sentuh ≥ 44×44 px • Focus Ring 3 px • Ikon Universal Fasilitas Disabilitas • Anotasi A11y (Stark/Include) &amp; Reading-Order Doc</text>
+
+  <!-- Arrow L2 -> L3 -->
+  <line x1="520" y1="388" x2="520" y2="426" stroke="#334155" stroke-width="1.8" marker-end="url(#a32)"/>
+
+  <!-- Lapisan 3: Modul Prototipe -->
+  <rect x="34" y="430" width="972" height="106" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.8"/>
+  <text x="520" y="456" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Lapisan 3: Modul Prototipe Interaktif Figma (100% Non-Regression Fitur Legacy)</text>
+  <text x="520" y="481" text-anchor="middle" font-size="12.6" fill="#1e293b"><tspan font-weight="700">Zona 1 (Inti):</tspan> Cari &amp; Filter Prodi (Alias) • Detail Kampus (Fisik vs Akademik, ULD, Prodi, Bukti) • Bandingkan Prodi • Antarmuka Ekstensi IDEA</text>
+  <text x="520" y="504" text-anchor="middle" font-size="12.6" fill="#1e293b"><tspan font-weight="700">Zona 2 (Sekunder):</tspan> Peta Kampus + Tabel Sinkron • Chatbot Terpandu • Dashboard Riset • Berita • Tentang Kami (Takarir/Transkrip/BISINDO)</text>
+  <text x="520" y="525" text-anchor="middle" font-size="11.8" fill="#475569">Desktop 1440 px • Seluler 360/320 px • Simulasi Zoom 200% • Halaman Publik &amp; Ekstensi Patuh WCAG 2.2 AA (Admin Dikecualikan)</text>
+
+  <!-- Arrow L3 -> L4 -->
+  <line x1="520" y1="536" x2="520" y2="572" stroke="#334155" stroke-width="1.8" marker-end="url(#a32)"/>
+
+  <!-- Lapisan 4: Konten Sampel -->
+  <rect x="34" y="576" width="972" height="56" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="1.8"/>
+  <text x="520" y="601" text-anchor="middle" font-size="13.5" font-weight="700" fill="#14532d">Lapisan 4: Konten Sampel Terkurasi &amp; Skenario Simulasi Situs Kampus Tujuan</text>
+  <text x="520" y="621" text-anchor="middle" font-size="12.2" fill="#166534">8–10 Kampus Sampel × 3–5 Prodi (dari Dataset 156 Kampus Mitra) • Alias Singkatan • 6 Kode Disabilitas • Skema Verifikasi 3 Tingkat</text>
+</svg>
