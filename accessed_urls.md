@@ -312,3 +312,38 @@
 | 2026-12-06 09:47:00 | `run_command` | `http://schemas.openxmlformats.org/officeDocument/2006/math` | Network Request / Fetch |
 | 2026-12-06 09:47:00 | `run_command` | `http://schemas.openxmlformats.org/wordprocessingml/2006/main` | Network Request / Fetch |
 | 2026-12-06 09:47:05 | `search_web` | `Query: "The Promise and Pitfalls of Web Accessibility Overlays for Blind and Low Vision Users" Makati 47 12 42%` | Search Web Event |
+| 2026-12-06 09:48:09 | `search_web` | `Query: "The Promise and Pitfalls of Web Accessibility Overlays" "47" "12" survey interview "42%" Makati` | Search Web Event |
+| 2026-12-06 09:48:13 | `search_web` | `Query: "The Promise and Pitfalls of Web Accessibility Overlays for Blind and Low Vision Users" authors ACM ASSETS 2024` | Search Web Event |
+| 2026-12-06 09:48:20 | `search_web` | `Query: "Makati" "Tigwell" "Shinohara" "survey" "interviews" participants "42%"` | Search Web Event |
+| 2026-12-06 09:49:07 | `search_web` | `Query: "10.32509/abdimoestopo.v8i2.4944" OR "Building A Sub-Website: Facilitating Accessibility For Inclusive Higher Education"` | Search Web Event |
+| 2026-12-06 09:49:10 | `search_web` | `Query: "10.32520/stmsi.v15i4.5824" OR "Accessibility Evaluation of University Websites in Indonesia based on WCAG 2.2 Guidelines"` | Search Web Event |
+| 2026-12-06 09:49:13 | `search_web` | `Query: "10.1007/s10209-025-01224-4" "Universal Access in the Information Society"` | Search Web Event |
+| 2026-12-06 09:49:16 | `search_web` | `Query: "10.1109/InCIT66780.2025.11276028" OR "Evaluating Online Content Accessibility Using WCAG 2.1: A Case Study of University Platforms"` | Search Web Event |
+| 2026-12-06 09:49:27 | `search_web` | `Query: "Sistemasi" "1184-1199" OR "5824" "Suryasih" 2026 month OR July OR April` | Search Web Event |
+| 2026-12-06 09:49:29 | `search_web` | `Query: "Universal Access in the Information Society" "Volume 24" "Issue 3" 2025 month OR August OR May` | Search Web Event |
+| 2026-12-06 09:49:33 | `search_web` | `Query: "2025 9th International Conference on Information Technology (InCIT)" date month 2025` | Search Web Event |
+| 2026-12-06 09:49:35 | `search_web` | `Query: "10.1007/s44217-026-01472-3" "Adedoja" "Discover Education"` | Search Web Event |
+| 2026-12-06 09:49:46 | `run_command` | `https://api.crossref.org/works/{doi}` | Network Request / Fetch |
+| 2026-12-06 09:52:10 | `search_web` | `Query: "10.1007/s10209-025-01270-y" "Universal Access in the Information Society"` | Search Web Event |
+| 2026-12-06 09:52:13 | `search_web` | `Query: "10.1051/e3sconf/202448402002" "Web Accessibility Evaluation Using WCAG 2.0"` | Search Web Event |
+| 2026-12-06 09:52:16 | `search_web` | `Query: "10.3991/ijoe.v20i13.50025" "Crafting Personalised Web Interfaces"` | Search Web Event |
+| 2026-12-06 09:52:18 | `search_web` | `Query: "10.3390/healthcare14131968" "Accessibility Recommendations of Interfaces"` | Search Web Event |
+| 2026-12-06 09:52:31 | `search_web` | `Query: "10.1007/s10209-025-01270-y" "issue" OR "March 2026" OR "2026" site:link.springer.com` | Search Web Event |
+| 2026-12-06 09:52:33 | `search_web` | `Query: "10.1051/e3sconf/202448402002" "Published online" site:e3s-conferences.org` | Search Web Event |
+| 2026-12-06 09:52:35 | `search_web` | `Query: "10.3991/ijoe.v20i13.50025" "Published" site:online-journals.org` | Search Web Event |
+| 2026-12-06 09:52:46 | `search_web` | `Query: "Universal Access in the Information Society" "Volume 25" "Issue 1" 2026 month` | Search Web Event |
+| 2026-12-06 09:52:50 | `search_web` | `Query: "E3S Web of Conferences" "484" "02002" "February 2024" OR "Published online"` | Search Web Event |
+| 2026-12-06 09:52:51 | `send_message` | `https://doi.org/10.1145/3663547.3759761`` | Network Request / Fetch |
+| 2026-12-06 09:52:51 | `send_message` | `https://doi.org/10.1145/3706599.3719974`` | Network Request / Fetch |
+| 2026-12-06 09:52:51 | `send_message` | `https://ideas.repec.org//h/...`).` | Network Request / Fetch |
+| 2026-12-06 09:52:51 | `send_message` | `https://ideas.repec.org//h/cwf/sapcha/9789915996691c06.html`` | Network Request / Fetch |
+| 2026-12-06 09:53:57 | `send_message` | `https://doi.org/10.57884/7468-WD55`.` | Network Request / Fetch |
+| 2026-12-06 09:53:57 | `send_message` | `https://peraturan.bpk.go.id/Details/132596/pp-no-13-tahun-2020`` | Network Request / Fetch |
+| 2026-12-06 09:53:57 | `send_message` | `https://peraturan.bpk.go.id/Details/285711/permendikbudriset-no-48-tahun-2023`` | Network Request / Fetch |
+| 2026-12-06 09:53:57 | `send_message` | `https://peraturan.bpk.go.id/Details/37251/uu-no-8-tahun-2016`` | Network Request / Fetch |
+| 2026-12-06 09:53:57 | `send_message` | `https://www.bps.go.id/id/publication/2024/12/20/43880dc0f8be5ab92199f8b9/potret-penyandang-disabilitas-di-indonesia-hasil-long-form-sp2020.html`` | Network Request / Fetch |
+| 2026-12-06 09:54:19 | `send_message` | `http://ideahub.telkomuniversity.ac.id`.` | Network Request / Fetch |
+| 2026-12-06 09:54:19 | `send_message` | `https://ideahub-snowy.vercel.app,` | Network Request / Fetch |
+| 2026-12-06 09:59:50 | `write_file` | `http://ideahub.telkomuniversity.ac.id`).` | Network Request / Fetch |
+| 2026-12-06 09:59:50 | `write_file` | `https://ideahub-snowy.vercel.app`` | Network Request / Fetch |
+| 2026-12-06 09:59:50 | `write_file` | `https://ideas.repec.org//h/...`),` | Network Request / Fetch |
