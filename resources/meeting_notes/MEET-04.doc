@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>[#CLU-10] Meeting 4: Bimbingan with Pak Aaz [16/10/2026]</title>
+    <meta http-equiv="Content-Type" Content="application/vnd.ms-word; charset=UTF-8">
+        <style type="text/css">
+
+.tableBorder, .grid
+{
+    background-color: #fff;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tableBorder td, .grid td
+{
+    vertical-align: top;
+    padding: 2px;
+    border: 1px solid #ccc;
+}
+
+.noPadding
+{
+    padding: 0 !important;
+}
+
+h3 .subText
+{
+    font-size: 60%;
+    font-weight: normal;
+}
+
+.tabLabel
+{
+    font-weight: bold;
+    border: 1px solid #ccc;
+    border-bottom:none;
+    padding: 2px;
+    display: inline;
+}
+
+td.blank
+{
+    padding: 0;
+    margin: 0;
+}
+
+.blank td
+{
+    border: none;
+}
+
+#descriptionArea
+{
+    margin: 0;
+    padding: 2px;
+    border: 1px solid #ccc;
+}
+
+hr
+{
+    border-top:1px solid #aaa;
+}
+
+hr.fullcontent
+{
+  height: 15px;
+  padding: 10px 0;
+  background: #fff url('https://coexlancasteruniversity.atlassian.net/images/icons/hr.gif') no-repeat scroll center;
+}
+
+</style>
+
+</head>
+<body>
+
+<table class="tableBorder" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" width="100%" colspan="2" valign="top">
+                            <h3 class="formtitle">
+                        [CLU-10]&nbsp;<a href="https://coexlancasteruniversity.atlassian.net/browse/CLU-10">Meeting 4: Bimbingan with Pak Aaz [16/10/2026]</a>
+            <span class="subText">
+               Created: 16/Oct/26                   &nbsp;Updated: 21/Nov/26
+
+                                    &nbsp;Due: 16/Oct/26
+                                                    &nbsp;Resolved: 16/Oct/26
+                            </span>
+            </h3>
+        </td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Status:</b></td>
+        <td width="80%">Persistent</td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Project:</b></td>
+        <td width="80%"><a href="https://coexlancasteruniversity.atlassian.net/secure/BrowseProject.jspa?id=10001">CoE x Lancaster University</a></td>
+    </tr>
+
+        <tr>
+            <td><b>Components:</b></td>
+            <td>
+                            None
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Affects versions:</b></td>
+            <td>
+                            None
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Fix versions:</b></td>
+            <td>
+                            None
+                </td>
+    </tr>
+    
+    
+    </table>
+
+<br />
+<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" valign="top" width="20%">
+            <b>Type:</b>
+        </td>
+        <td bgcolor="#ffffff" valign="top"  width="30%" >
+            Meeting
+        </td>
+
+                    <td bgcolor="#f0f0f0">
+                <b>Priority:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap>
+                Medium
+            </td>
+            </tr>
+    <tr>
+                        <td bgcolor="#f0f0f0" valign="top" width="20%">
+                <b>Reporter:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top"  width="30%" >
+                                        
+                
+        
+            <a class="user-hover" rel="712020:b1874da5-4d5c-4541-b20f-4c58d1006f01"
+                id="word_reporter_712020:b1874da5-4d5c-4541-b20f-4c58d1006f01"
+                href="https://coexlancasteruniversity.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Ab1874da5-4d5c-4541-b20f-4c58d1006f01">
+                    Daniyal Arshaq Sudrajat
+                </a>
+
+                            </td>
+        
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Assignee:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap  width="30%" >
+                                        
+                
+        
+            <a class="user-hover" rel="712020:68d75bcf-a085-4ca8-b2a3-efd04d9db1dc"
+                id="word_assignee_712020:68d75bcf-a085-4ca8-b2a3-efd04d9db1dc"
+                href="https://coexlancasteruniversity.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3A68d75bcf-a085-4ca8-b2a3-efd04d9db1dc">
+                    Aslam Rizky Fadillah
+                </a>
+
+                            </td>
+            </tr>
+    	<tr>
+		<td bgcolor="#f0f0f0" width="20%">
+			<b>Resolution:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+                            Done
+                    </td>
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Votes:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+                0
+            </td>
+        
+    </tr>
+    
+        <tr>
+        <td bgcolor="#f0f0f0" width="20%">
+            <b>Labels:</b>
+        </td>
+        <td id="labels-10053-value" class="value" bgcolor="#ffffff" valign="top" colspan="3" nowrap>
+                            Meeting                    </td>
+    </tr>
+    
+    	<tr>
+        		<td bgcolor="#f0f0f0" width="20%"><b>Remaining Estimate:</b></td>
+        <td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Not Specified
+            		</td>
+    </tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Time Spent:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Not Specified
+            		</td>
+	</tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Original estimate:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Not Specified
+            		</td>
+    </tr>
+    
+    </table>
+
+
+
+    <br />
+
+    	<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+            
+
+        
+    
+
+
+    
+                        <tr>
+                <td bgcolor="#f0f0f0" width="20%" valign="top"><b>Rank:</b></td>
+                <td id="customfield_10019-10053-value" class="value" bgcolor="#ffffff" width="80%">      0|i0003x:
+  </td>
+            </tr>
+                                <tr>
+                <td bgcolor="#f0f0f0" width="20%" valign="top"><b>Start date:</b></td>
+                <td id="customfield_10015-10053-value" class="value" bgcolor="#ffffff" width="80%">          <span title="16/Oct/26"><time datetime="2026-10-16">16/Oct/26</time></span>
+    </td>
+            </tr>
+                                <tr>
+                <td bgcolor="#f0f0f0" width="20%" valign="top"><b>Additional Assignees:</b></td>
+                <td id="customfield_10043-10053-value" class="value" bgcolor="#ffffff" width="80%"><div class="shorten" id="customfield_10043-field">
+                        <span class="tinylink">        <span class="user-hover" rel="eba002ed-61cb-4791-8d6d-3edbdbc3fa44" id="multiuser_cf_eba002ed-61cb-4791-8d6d-3edbdbc3fa44">Daniyal Arshaq Sudrajat</span></span>,                                 <span class="tinylink">        <span class="user-hover" rel="ug:1eb5f882-1b2f-4cf9-bbcb-d00156221d59" id="multiuser_cf_ug:1eb5f882-1b2f-4cf9-bbcb-d00156221d59">Rakha Fatih</span></span>            </div>
+</td>
+            </tr>
+            </table>
+
+    <br/>
+
+    <table cellpadding="2" cellspacing="0" border="0" width="100%" align="center">
+    <tr>
+        <td bgcolor="#bbbbbb" width="1%" nowrap align="center">
+            &nbsp;<font color="#ffffff"><b>Description</b></font>&nbsp;
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    </table>
+
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td id="descriptionArea">
+            <p><b>NOTULENSI BIMBINGAN CAPSTONE / TUGAS AKHIR</b></p>
+
+<p>Kehadiran:</p>
+
+<ul>
+	<li>Aslam Rizky Fadillahm (103022330152) (QA)</li>
+	<li>Rakha Fatih Athallah (103022300130) (FE)</li>
+	<li>Daniyal Arshaq Sudrajat (103022330076) (UI/UX)</li>
+</ul>
+
+
+<p>Waktu:</p>
+
+<ul>
+	<li>16 Oktober 2026, Jam 09.00-09.40 (40 menit)</li>
+</ul>
+
+
+
+
+<ol>
+	<li><b>Informasi Pertemuan</b></li>
+</ol>
+
+
+<ul>
+	<li><b>Pihak yang Hadir:</b> Dosen Pembimbing dan 3 orang mahasiswa bimbingan (Aslam, Rakha, Daniyal).</li>
+	<li><b>Agenda Utama:</b> Evaluasi progres teknis, penertiban administrasi notulensi bimbingan, serta penyusunan kerangka akar permasalahan (<em>root cause</em>) untuk Bab 1.</li>
+</ul>
+
+
+
+<ol>
+	<li><b>Evaluasi Progres &amp; Administrasi Bimbingan</b></li>
+</ol>
+
+
+<ul>
+	<li><b>Progres Pertemuan Sebelumnya (Bersama Pak Indra):</b> Mahasiswa telah melakukan pertemuan dengan Pak Indra pada minggu sebelumnya untuk membahas perbaikan <em>website</em>, bahasa pemrograman yang digunakan, serta rencana pemberian akses GitHub.</li>
+	<li><b>Kendala Teknis Saat Ini:</b> Mahasiswa belum mendapatkan tautan (<em>link</em>) GitHub dari Pak Indra dan akan segera menanyakannya kembali. Selain itu, alur sistem (<em>flow</em>) pada <em>website</em> IdeaHub belum sepenuhnya jelas karena mahasiswa belum memiliki akses <em>admin</em>, melainkan baru memiliki akses untuk peran orang tua dan pengguna lainnya yang tampilannya terlihat belum memiliki perbedaan.</li>
+	<li><b>Ketentuan Notulensi &amp; Logbook:</b> Dosen pembimbing mewajibkan pembuatan notulensi di setiap pertemuan bimbingan (termasuk membagikan ulang notulensi pertemuan sebelumnya bersama Pak Indra) untuk dikirimkan ke grup. Notulensi harus memuat daftar kehadiran, nama pembimbing, waktu (jam dan tanggal), serta catatan hasil diskusi agar progres dapat dipantau oleh kedua pembimbing dan memudahkan mahasiswa saat menyalin (<em>copy-paste</em>) ke dalam <em>logbook</em>.</li>
+</ul>
+
+
+
+<ol>
+	<li><b>Pembahasan Materi: Penyusunan Bab 1 &amp; Akar Permasalahan (</b><b><em>Root Cause</em></b><b>)</b></li>
+</ol>
+
+
+<ul>
+	<li><b>Fokus Bimbingan:</b> Dosen pembimbing memfokuskan arahan pada prinsip, penulisan buku/dokumen, dan tata cara penelitian (khususnya Bab 1).</li>
+	<li><b>Identifikasi Aktor dan Masalah:</b> Penyusunan akar permasalahan dimulai dari konteks umum mengenai disabilitas yang dijabarkan ke dalam kendala dari masing-masing aktor terkait:
+	<ul>
+		<li><b>Orang Tua:</b> Mengalami kendala dalam memilih universitas yang ramah disabilitas.</li>
+		<li><b>Mahasiswa / Calon Mahasiswa Disabilitas:</b> Memiliki kendala tersendiri yang perlu diidentifikasi datanya.</li>
+		<li><b>Pemerintah / Pemangku Kebijakan / Dinas Sosial (Dinsos) / Mitra (NGO):</b> Memiliki permasalahan terkait pengelolaan dan pendataan aksesibilitas.</li>
+	</ul>
+	</li>
+	<li><b>Metode Pengumpulan Data Masalah:</b> Seluruh permasalahan yang ditulis pada Bab 1 harus didasarkan pada data yang diperoleh melalui 4 cara:
+	<ol>
+		<li><b>Riset / Studi Literatur:</b> Bersumber dari <em>paper</em>, publikasi ilmiah, berita, atau data BPS.</li>
+		<li><b>Wawancara:</b> Dilakukan kepada pihak mitra/NGO (seperti Mbak Yus), orang tua, mahasiswa disabilitas secara langsung, atau pihak layanan disabilitas.</li>
+		<li><b>Observasi:</b> Pengamatan langsung terhadap objek permasalahan.</li>
+		<li><b>Survei:</b> Penyebaran kuesioner untuk mendapatkan data pendukung.</li>
+	</ol>
+	</li>
+	<li><b>Analisis Solusi (IdeaHub &amp; Ekstensi/</b><b><em>Add-ons</em></b><b>):</b>
+	<ul>
+		<li><b>Solusi Pertama (Website IdeaHub):</b> Hadir sebagai <em>dashboard</em> layanan pemilihan dan pendataan universitas di Indonesia yang memiliki akses disabilitas.</li>
+		<li><b>Kelemahan Solusi Pertama:</b> Belum semua universitas mempublikasikan data ketersediaan akses disabilitas mereka. Selain itu, berdasarkan diskusi dengan mitra (Mbak Yus), pendataan melalui survei sangat sulit dilakukan dan hasilnya kurang valid meskipun sudah melalui kementerian.</li>
+		<li><b>Solusi Terpilih (Pengembangan &amp; Ekspansi):</b> Mengatasi kekurangan pada <em>website</em> IdeaHub sekaligus membuat ekspansi berupa ekstensi atau <em>add-ons</em> untuk akses disabilitas dan pendataan secara masif. Penggunaan <em>add-ons</em> dipilih karena mudah diinstal, tidak mengubah kode program dari <em>website</em> kampus tujuan, memberikan nilai tambah (<em>value</em>) bagi <em>website</em> ramah disabilitas, serta mewajibkan proses registrasi yang sekaligus berfungsi sebagai mekanisme pendataan.</li>
+	</ul>
+	</li>
+</ul>
+
+
+
+<ol>
+	<li><b>Pembagian Peran (</b><b><em>Role</em></b><b>) &amp; Penyusunan Dokumen</b></li>
+</ol>
+
+
+<ul>
+	<li><b>Pengerjaan Dokumen:</b> Dokumen disusun secara individu sesuai peran (<em>role</em>) masing-masing, namun memiliki akar permasalahan Bab 1 yang sama dan dikerjakan secara paralel (saling membantu dalam riset tanpa harus menunggu bagian <em>System Analyst</em> selesai).</li>
+	<li><b>System Analyst (SA):</b> Menyusun analisis akar permasalahan hingga alasan mengapa solusi ekstensi/<em>add-ons</em> tersebut diperlukan.</li>
+	<li><b>UI/UX:</b> Merancang antarmuka dan pengalaman pengguna ekstensi berdasarkan metode desain yang dipilih.</li>
+	<li><b>QA (</b><b><em>Quality Assurance</em></b><b>) &amp; Backend:</b> Bagian QA berfokus menguji <em>non-functional requirement</em> (seperti kecepatan/<em>speed</em> dan standar aksesibilitas WCAG), sedangkan pengujian <em>functional requirement</em> (FR) dilakukan di sisi <em>backend</em> (misalnya menggunakan metode <em>Blackbox</em>).</li>
+</ul>
+
+
+
+<ol>
+	<li><b>Standar Dokumentasi &amp; Kriteria Penilaian</b></li>
+</ol>
+
+
+<ul>
+	<li><b>Bukti Pengumpulan Data:</b> Setiap kegiatan wawancara wajib memiliki daftar pertanyaan tertulis, bukti rekaman (<em>record</em>), notulensi, foto dokumentasi, serta keterangan waktu dan tanggal yang disimpan secara rapi di dalam Google Drive.</li>
+	<li><b>Fokus Penilaian (</b><b><em>Human as Decision</em></b><b>):</b> Penilaian Capstone saat ini tidak lagi sekadar melihat apakah aplikasi berjalan atau bagus (mengingat sudah adanya bantuan AI), melainkan menilai proses pengambilan keputusan (<em>decision making</em>) dari mahasiswa, yaitu alasan mendasar (<em>why</em> dan <em>how</em>) di balik setiap pemilihan fitur, desain, maupun teknis.</li>
+</ul>
+
+
+
+<ol>
+	<li><b>Tindak Lanjut (</b><b><em>Action Items</em></b><b>) untuk Pertemuan Minggu Depan</b></li>
+</ol>
+
+
+<ul>
+	<li>Membagikan notulensi pertemuan saat ini dan pertemuan-pertemuan sebelumnya ke dalam grup bimbingan.</li>
+	<li>Menanyakan tindak lanjut tautan GitHub kepada Pak Indra.</li>
+	<li>Memulai proses riset, wawancara (ke Mbak Yus, orang tua, mahasiswa, atau layanan disabilitas), observasi, dan survei beserta kelengkapan dokumentasinya di Google Drive.</li>
+	<li>Menyelesaikan kerangka analisis permasalahan, data pendukung, dan alternatif solusi dalam bentuk teks/dokumen (diharapkan sudah berbentuk draf Bab 1) untuk dilaporkan pada bimbingan minggu depan.</li>
+</ul>
+
+            <br/>
+        </td>
+    </tr>
+    </table>
+
+Generated at Fri Dec 04 15:13:59 UTC 2026 by Daniyal Arshaq Sudrajat using Jira 1001.0.0-SNAPSHOT#100298-rev:46831ff5698f6e11eac9cb4841e4f2b84df2f950.
+
+</body>
+</html>

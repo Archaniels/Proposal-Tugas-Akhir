@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>[#CLU-59] Meeting 11: Bimbingan with Pak Aaz [04/12/2026] [WEEK 12]</title>
+    <meta http-equiv="Content-Type" Content="application/vnd.ms-word; charset=UTF-8">
+        <style type="text/css">
+
+.tableBorder, .grid
+{
+    background-color: #fff;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tableBorder td, .grid td
+{
+    vertical-align: top;
+    padding: 2px;
+    border: 1px solid #ccc;
+}
+
+.noPadding
+{
+    padding: 0 !important;
+}
+
+h3 .subText
+{
+    font-size: 60%;
+    font-weight: normal;
+}
+
+.tabLabel
+{
+    font-weight: bold;
+    border: 1px solid #ccc;
+    border-bottom:none;
+    padding: 2px;
+    display: inline;
+}
+
+td.blank
+{
+    padding: 0;
+    margin: 0;
+}
+
+.blank td
+{
+    border: none;
+}
+
+#descriptionArea
+{
+    margin: 0;
+    padding: 2px;
+    border: 1px solid #ccc;
+}
+
+hr
+{
+    border-top:1px solid #aaa;
+}
+
+hr.fullcontent
+{
+  height: 15px;
+  padding: 10px 0;
+  background: #fff url('https://coexlancasteruniversity.atlassian.net/images/icons/hr.gif') no-repeat scroll center;
+}
+
+</style>
+
+</head>
+<body>
+
+<table class="tableBorder" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" width="100%" colspan="2" valign="top">
+                            <h3 class="formtitle">
+                        [CLU-59]&nbsp;<a href="https://coexlancasteruniversity.atlassian.net/browse/CLU-59">Meeting 11: Bimbingan with Pak Aaz [04/12/2026] [WEEK 12]</a>
+            <span class="subText">
+               Created: 04/Dec/26                   &nbsp;Updated: 04/Dec/26
+
+                                    &nbsp;Due: 04/Dec/26
+                                                    &nbsp;Resolved: 04/Dec/26
+                            </span>
+            </h3>
+        </td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Status:</b></td>
+        <td width="80%">Persistent</td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Project:</b></td>
+        <td width="80%"><a href="https://coexlancasteruniversity.atlassian.net/secure/BrowseProject.jspa?id=10001">CoE x Lancaster University</a></td>
+    </tr>
+
+        <tr>
+            <td><b>Components:</b></td>
+            <td>
+                            None
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Affects versions:</b></td>
+            <td>
+                            None
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Fix versions:</b></td>
+            <td>
+                            None
+                </td>
+    </tr>
+    
+    
+    </table>
+
+<br />
+<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" valign="top" width="20%">
+            <b>Type:</b>
+        </td>
+        <td bgcolor="#ffffff" valign="top"  width="30%" >
+            Meeting
+        </td>
+
+                    <td bgcolor="#f0f0f0">
+                <b>Priority:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap>
+                Medium
+            </td>
+            </tr>
+    <tr>
+                        <td bgcolor="#f0f0f0" valign="top" width="20%">
+                <b>Reporter:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top"  width="30%" >
+                                        
+                
+        
+            <a class="user-hover" rel="712020:b1874da5-4d5c-4541-b20f-4c58d1006f01"
+                id="word_reporter_712020:b1874da5-4d5c-4541-b20f-4c58d1006f01"
+                href="https://coexlancasteruniversity.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Ab1874da5-4d5c-4541-b20f-4c58d1006f01">
+                    Daniyal Arshaq Sudrajat
+                </a>
+
+                            </td>
+        
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Assignee:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap  width="30%" >
+                                        
+                
+        
+            <a class="user-hover" rel="712020:68d75bcf-a085-4ca8-b2a3-efd04d9db1dc"
+                id="word_assignee_712020:68d75bcf-a085-4ca8-b2a3-efd04d9db1dc"
+                href="https://coexlancasteruniversity.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3A68d75bcf-a085-4ca8-b2a3-efd04d9db1dc">
+                    Aslam Rizky Fadillah
+                </a>
+
+                            </td>
+            </tr>
+    	<tr>
+		<td bgcolor="#f0f0f0" width="20%">
+			<b>Resolution:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+                            Done
+                    </td>
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Votes:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+                0
+            </td>
+        
+    </tr>
+    
+        <tr>
+        <td bgcolor="#f0f0f0" width="20%">
+            <b>Labels:</b>
+        </td>
+        <td id="labels-10148-value" class="value" bgcolor="#ffffff" valign="top" colspan="3" nowrap>
+                            Meeting                    </td>
+    </tr>
+    
+    	<tr>
+        		<td bgcolor="#f0f0f0" width="20%"><b>Remaining Estimate:</b></td>
+        <td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Not Specified
+            		</td>
+    </tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Time Spent:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Not Specified
+            		</td>
+	</tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Original estimate:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Not Specified
+            		</td>
+    </tr>
+    
+    </table>
+
+
+
+    <br />
+
+    	<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+            
+
+        
+    
+
+
+    
+                        <tr>
+                <td bgcolor="#f0f0f0" width="20%" valign="top"><b>Rank:</b></td>
+                <td id="customfield_10019-10148-value" class="value" bgcolor="#ffffff" width="80%">      0|i000bm:
+  </td>
+            </tr>
+                                <tr>
+                <td bgcolor="#f0f0f0" width="20%" valign="top"><b>Start date:</b></td>
+                <td id="customfield_10015-10148-value" class="value" bgcolor="#ffffff" width="80%">          <span title="04/Dec/26"><time datetime="2026-12-04">04/Dec/26</time></span>
+    </td>
+            </tr>
+                                <tr>
+                <td bgcolor="#f0f0f0" width="20%" valign="top"><b>Additional Assignees:</b></td>
+                <td id="customfield_10043-10148-value" class="value" bgcolor="#ffffff" width="80%"><div class="shorten" id="customfield_10043-field">
+                        <span class="tinylink">        <span class="user-hover" rel="eba002ed-61cb-4791-8d6d-3edbdbc3fa44" id="multiuser_cf_eba002ed-61cb-4791-8d6d-3edbdbc3fa44">Daniyal Arshaq Sudrajat</span></span>,                                 <span class="tinylink">        <span class="user-hover" rel="ug:07033f1e-5709-414d-92d8-f4efd63f2929" id="multiuser_cf_ug:07033f1e-5709-414d-92d8-f4efd63f2929">Deru Khairan Djuharianto</span></span>,                                 <span class="tinylink">        <span class="user-hover" rel="ug:1eb5f882-1b2f-4cf9-bbcb-d00156221d59" id="multiuser_cf_ug:1eb5f882-1b2f-4cf9-bbcb-d00156221d59">Rakha Fatih</span></span>,                                 <span class="tinylink">        <span class="user-hover" rel="ug:194b245f-fd53-439b-a10a-0ac42d1b1c5c" id="multiuser_cf_ug:194b245f-fd53-439b-a10a-0ac42d1b1c5c">Tahta Account</span></span>            </div>
+</td>
+            </tr>
+            </table>
+
+    <br/>
+
+    <table cellpadding="2" cellspacing="0" border="0" width="100%" align="center">
+    <tr>
+        <td bgcolor="#bbbbbb" width="1%" nowrap align="center">
+            &nbsp;<font color="#ffffff"><b>Description</b></font>&nbsp;
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    </table>
+
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td id="descriptionArea">
+            <p><b>NOTULENSI BIMBINGAN CAPSTONE / TUGAS AKHIR</b></p>
+
+<p> </p>
+
+<p><b>Kehadiran</b><br/>
+Aslam Rizky Fadillahm (103022330152) (QA)<br/>
+Rakha Fatih Athallah (103022300130) (FE)<br/>
+Daniyal Arshaq Sudrajat (103022330076) (UI/UX)<br/>
+Deru Khairan Djuharianto (103022300101) (BE + AI)<br/>
+M. Tahtafaiz Madani (103022300142) (SA)</p>
+
+<p> </p>
+
+<p><b>Waktu</b>: 04 Desember 2026, Jam 14.30-15.30 (60 menit)</p>
+
+
+
+<h2><a name="1.KoordinasiProposalKelompok%26Administrasi"></a>1. Koordinasi Proposal Kelompok &amp; Administrasi</h2>
+
+<ul>
+	<li><b>Fokus Progres Saat Ini:</b> Selama minggu berjalan, seluruh anggota masih berfokus menyelesaikan proposal individu sehingga penyusunan dokumen proposal tim belum dimulai.</li>
+	<li><b>Tenggat Waktu:</b> Pengumpulan proposal individu (DE 1) dan berkas proposal tim jatuh pada hari yang sama, yakni <b>Senin, 7 Desember 2026</b>, sesuai pengumuman dari Bu Annisa.</li>
+	<li><b>Kebutuhan Template Proposal Tim:</b> Mahasiswa belum menemukan format resmi untuk proposal tim. Pak Aaz mengarahkan agar mahasiswa segera menanyakan ketersediaan <em>template</em> dan batas bab yang diminta kepada Bu Annisa atau dosen pengelola Capstone (Pak Fadil / Bu Tami).</li>
+	<li><b>Karakteristik Proposal Tim:</b> Dokumen tim bukan sekadar penggabungan seluruh proposal individu, melainkan pemaparan permasalahan IDEA Hub dan teknik penyelesaian secara umum (<em>general</em>). Strukturnya banyak beririsan dengan latar belakang <em>System Analyst</em> (SA) dan serupa dengan contoh proposal yang sebelumnya pernah dibagikan Pak Aaz.</li>
+</ul>
+
+
+<h2><a name="2.EvaluasiProgresProposalIndividu"></a>2. Evaluasi Progres Proposal Individu</h2>
+
+<h3><a name="A.PeranQualityAssurance%28QA%29"></a>A. Peran <em>Quality Assurance</em> (QA)</h3>
+
+<ul>
+	<li><b>Progres Dilaporkan:</b>
+	<ul>
+		<li>Rumusan masalah sudah dirampingkan dari 3 poin menjadi 2 poin (pengujian fungsional/regresi serta pengujian berbasis ISO/IEC dan WCAG) dengan tujuan penelitian yang disesuaikan.</li>
+		<li>Latar belakang telah dipadatkan dari 4–5 halaman menjadi 2 halaman, dan jadwal kegiatan difokuskan pada peran QA.</li>
+		<li>Telah menyusun diagram blok <em>research gap</em> di Bab 2 (mencakup pengujian fungsional, ISO/IEC, WCAG, LLM, dan <em>traceability</em>) serta diagram alur metodologi di Bab 3 (mulai dari identifikasi objek hingga rekapitulasi <em>defect</em>).</li>
+	</ul>
+	</li>
+	<li><b>Masukan &amp; Revisi:</b>
+	<ul>
+		<li>Diagram analisis kajian pustaka di Bab 2 dinilai bebas dan sudah dapat diterima.</li>
+		<li><b>Revisi Bab 3 (Diagram Blok):</b> Alur metodologi dinilai masih terlalu rumit dan terkesan bekerja terpisah dari tim. QA tidak perlu memulai dari tahap identifikasi objek/kebutuhan sendiri karena <em>Functional Requirement</em> (FR) dan <em>Non-Functional Requirement</em> (NFR) merupakan keluaran dari SA. Diagram harus menampilkan keterkaitan alur tim terlebih dahulu, lalu mendetailkan proses pengujian hanya pada tahap QA.</li>
+		<li>Pastikan seluruh poin tujuan penelitian benar-benar menjawab rumusan masalah yang ditetapkan.</li>
+	</ul>
+	</li>
+</ul>
+
+
+<h3><a name="B.PeranBackend%28Deru%29"></a>B. Peran <em>Backend</em> (Deru)</h3>
+
+<ul>
+	<li><b>Progres Dilaporkan:</b>
+	<ul>
+		<li>Latar belakang telah dipadatkan dari ~5 halaman menjadi 2,5 halaman dengan fokus pada kebutuhan <em>backend</em> (<em>chatbot</em> 24 jam serta ekstensi/integrasi layanan multiplatform).</li>
+		<li>Jadwal kegiatan sementara disusun secara mandiri karena <em>Gantt chart</em> tim (dari Tahta) belum selesai.</li>
+		<li>Telah menyusun diagram blok alur kerja <em>backend</em> (pengolahan data, perancangan <em>backend</em>, implementasi, pembuatan <em>chatbot</em>, dan pengujian).</li>
+	</ul>
+	</li>
+	<li><b>Masukan &amp; Revisi:</b>
+	<ul>
+		<li><b>Format Sitasi &amp; Indikasi</b> <b><em>Copy-Paste</em></b> <b>AI:</b> Gaya sitasi masih tidak konsisten karena mencampur format APA (seperti nama penulis dan tahun dalam tanda kurung) dengan format IEEE (kurung siku). Mahasiswa mengakui sebagian rangkuman dibantu AI dan belum disesuaikan formatnya. Seluruh sitasi wajib diseragamkan ke format <b>IEEE</b> serta diverifikasi ulang akurasinya.</li>
+		<li><b>Struktur &amp; Kualitas Bab 1:</b>
+		<ul>
+			<li>Masih terdapat banyak landasan teori di Bab 1; seluruh teori wajib dipindahkan ke Bab 2 agar Bab 1 fokus menceritakan alur permasalahan secara runut dan sederhana.</li>
+			<li>Panjang paragraf terlalu padat (hingga 20 baris); disarankan dipecah menjadi sekitar <b>5–10 baris per paragraf</b>.</li>
+			<li>Rumusan masalah dan tujuan wajib disesuaikan menjadi <b>2 poin</b> sesuai arahan bimbingan sebelumnya.</li>
+		</ul>
+		</li>
+		<li><b>Penguasaan Materi &amp; Justifikasi Solusi:</b> Mahasiswa sempat kesulitan menjelaskan rincian masalah <em>chatbot</em> dan ekstensi tanpa mencari ulang di dokumennya. Pak Aaz menekankan agar mahasiswa lebih serius mencatat arahan bimbingan serta menjelaskan alasan kuat mengapa <em>chatbot</em> dan integrasi ekstensi menjadi solusi atas permasalahan mitra.</li>
+		<li><b>Revisi Bab 3 (Diagram Blok):</b> Sederhanakan diagram dan tampilkan posisi <em>backend</em> dalam satu siklus kerja tim (bersama SA, UI/UX, <em>Frontend</em>, dan QA), lalu uraikan detail metode pengembangan hanya pada bagian <em>backend</em>.</li>
+	</ul>
+	</li>
+</ul>
+
+
+<h2><a name="3.ArahanTeknisuntukSeluruhTim"></a>3. Arahan Teknis untuk Seluruh Tim</h2>
+
+<h3><a name="A.PenyusunanRumusanMasalah%26Tujuan%28Bab1%29"></a>A. Penyusunan Rumusan Masalah &amp; Tujuan (Bab 1)</h3>
+
+<ul>
+	<li><b>Batasan Jumlah:</b> Rumusan masalah dan tujuan penelitian cukup dibuat <b>2 poin</b> (tidak perlu 3 poin karena setara cakupan tesis). Ketepatan dalam menyederhanakan dan merumuskan masalah memiliki bobot penilaian terbesar.</li>
+	<li><b>Penurunan dari</b> <b><em>Fishbone</em></b><b>:</b> Akar masalah diturunkan dari diagram <em>fishbone</em> tim lalu dibagi sesuai lingkup masing-masing peran agar saling terhubung membentuk satu sistem utuh.</li>
+	<li><b>Pola Rumusan Masalah per Peran:</b>
+	<ul>
+		<li><b>System Analyst (SA):</b> (1) Mendefinisikan permasalahan mitra ke dalam bentuk FR dan NFR; (2) Memodelkan permasalahan ke dalam bentuk pemodelan sistem (misalnya BPMN atau sejenisnya).</li>
+		<li><b>Peran Non-SA (UI/UX, Frontend, Backend, QA):</b> (1) Aspek <b>implementasi/perumusan</b> (bagaimana merancang/mengimplementasikan solusi atau menyusun daftar uji sesuai standar/metode terkait); (2) Aspek <b>pengukuran/evaluasi</b> (bagaimana mengevaluasi dan mengukur hasil implementasi atau pengujian secara terukur).</li>
+	</ul>
+	</li>
+</ul>
+
+
+<h3><a name="B.StandarisasiDiagramBlokMetodologi%28Bab3%29"></a>B. Standarisasi Diagram Blok Metodologi (Bab 3)</h3>
+
+<ul>
+	<li>Seluruh anggota tim wajib menyusun diagram blok metodologi yang menunjukkan keterkaitan alur kerja lintas peran secara utuh, bukan terpisah sendiri-sendiri:
+	<ol>
+		<li><b>System Analyst (SA):</b> <em>Requirement gathering</em> (wawancara, observasi, dll.) yang menghasilkan keluaran <b>FR dan NFR</b>.</li>
+		<li><b>UI/UX:</b> Mengolah kebutuhan menjadi keluaran <b>Mockup</b>, dll..</li>
+		<li><b>Frontend &amp; Backend:</b> Tahap pengembangan sistem (dapat digambarkan berurutan atau sejajar/berdampingan dalam satu fase apabila dikerjakan paralel).</li>
+		<li><b>Quality Assurance (QA):</b> Tahap pengujian sistem hingga dokumentasi/selesai.</li>
+	</ol>
+	</li>
+	<li>Setiap mahasiswa hanya perlu <b>mendetailkan tahapan proses dan metode pada porsi perannya masing-masing</b> (misalnya dengan memberi tanda/lingkaran pada blok fokusnya), sedangkan tahapan peran lain cukup digambarkan secara ringkas.</li>
+</ul>
+
+
+<h3><a name="C.PemisahanTeori%26ContohReferensi"></a>C. Pemisahan Teori &amp; Contoh Referensi</h3>
+
+<ul>
+	<li>Seluruh teori yang masih berada di Bab 1 (Pendahuluan) wajib dipindahkan ke Bab 2 (Kajian Pustaka).</li>
+	<li>Pak Aaz berencana membagikan satu contoh proposal milik mahasiswa/rekan lain yang dinilai sudah baik sebagai acuan penyederhanaan narasi masalah.</li>
+</ul>
+
+
+<h2><a name="4.RencanaTindakLanjut%26Linimasa%28ActionItems%29"></a>4. Rencana Tindak Lanjut &amp; Linimasa (<em>Action Items</em>)</h2>
+
+<h2><a name="4.RencanaTindakLanjut%26Linimasa%28ActionItems%29"></a>4. Rencana Tindak Lanjut &amp; Linimasa (<em>Action Items</em>)</h2>
+
+<ul>
+	<li><b>Konfirmasi</b> <b><em>template</em></b> <b>proposal tim (PIC: Perwakilan Mahasiswa — Segera, Jumat, 4 Des 2026):</b> Menanyakan format dan batas bab proposal kelompok kepada Bu Annisa atau dosen Capstone (Pak Fadil / Bu Tami).</li>
+	<li><b>Revisi Bab 1 dan Bab 3 proposal individu (PIC: Seluruh Anggota Tim — Jumat malam, 4 Des 2026):</b> Menyederhanakan narasi Bab 1, memindahkan teori ke Bab 2, merapikan panjang paragraf (5–10 baris), menyeragamkan sitasi ke format IEEE, memastikan 2 rumusan masalah &amp; tujuan, serta menyusun ulang diagram blok Bab 3 agar terintegrasi lintas peran.</li>
+	<li><b>Kirim berkas revisi ke dosen pembimbing (PIC: Seluruh Anggota Tim — Sabtu, 5 Des 2026):</b> Mengirimkan seluruh dokumen proposal individu hasil revisi kepada Pak Aaz.</li>
+	<li><b>Penyusunan proposal kelompok (PIC: Seluruh Anggota Tim — Sabtu–Minggu, 5–6 Des 2026):</b> Mengerjakan dokumen proposal tim secara paralel sesuai <em>template</em> yang diperoleh.</li>
+	<li><b><em>Review</em></b> <b>lanjutan dan finalisasi (PIC: Pak Aaz — Minggu, 6 Des 2026):</b> Memberikan masukan akhir terhadap berkas yang dikirimkan serta membagikan contoh proposal acuan.</li>
+	<li><b>Evaluasi akhir sebelum pengumpulan (PIC: Seluruh Anggota Tim — Minggu malam, 6 Des 2026):</b> Memperbaiki catatan final dari hasil <em>review</em> Pak Aaz.</li>
+	<li><b>Pengumpulan proposal (PIC: Seluruh Anggota Tim — Senin, 7 Des 2026):</b> Mengumpulkan (<em>submit</em>) proposal individu (DE1) beserta proposal kelompok (D2).</li>
+</ul>
+
+            <br/>
+        </td>
+    </tr>
+    </table>
+
+Generated at Fri Dec 04 15:11:49 UTC 2026 by Daniyal Arshaq Sudrajat using Jira 1001.0.0-SNAPSHOT#100298-rev:46831ff5698f6e11eac9cb4841e4f2b84df2f950.
+
+</body>
+</html>

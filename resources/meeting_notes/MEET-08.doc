@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>[#CLU-31] Meeting 8: Bimbingan with Pak Indra [18/11/2026]</title>
+    <meta http-equiv="Content-Type" Content="application/vnd.ms-word; charset=UTF-8">
+        <style type="text/css">
+
+.tableBorder, .grid
+{
+    background-color: #fff;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tableBorder td, .grid td
+{
+    vertical-align: top;
+    padding: 2px;
+    border: 1px solid #ccc;
+}
+
+.noPadding
+{
+    padding: 0 !important;
+}
+
+h3 .subText
+{
+    font-size: 60%;
+    font-weight: normal;
+}
+
+.tabLabel
+{
+    font-weight: bold;
+    border: 1px solid #ccc;
+    border-bottom:none;
+    padding: 2px;
+    display: inline;
+}
+
+td.blank
+{
+    padding: 0;
+    margin: 0;
+}
+
+.blank td
+{
+    border: none;
+}
+
+#descriptionArea
+{
+    margin: 0;
+    padding: 2px;
+    border: 1px solid #ccc;
+}
+
+hr
+{
+    border-top:1px solid #aaa;
+}
+
+hr.fullcontent
+{
+  height: 15px;
+  padding: 10px 0;
+  background: #fff url('https://coexlancasteruniversity.atlassian.net/images/icons/hr.gif') no-repeat scroll center;
+}
+
+</style>
+
+</head>
+<body>
+
+<table class="tableBorder" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" width="100%" colspan="2" valign="top">
+                            <h3 class="formtitle">
+                        [CLU-31]&nbsp;<a href="https://coexlancasteruniversity.atlassian.net/browse/CLU-31">Meeting 8: Bimbingan with Pak Indra [18/11/2026]</a>
+            <span class="subText">
+               Created: 18/Nov/26                   &nbsp;Updated: 21/Nov/26
+
+                                    &nbsp;Due: 18/Nov/26
+                                                    &nbsp;Resolved: 18/Nov/26
+                            </span>
+            </h3>
+        </td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Status:</b></td>
+        <td width="80%">Persistent</td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Project:</b></td>
+        <td width="80%"><a href="https://coexlancasteruniversity.atlassian.net/secure/BrowseProject.jspa?id=10001">CoE x Lancaster University</a></td>
+    </tr>
+
+        <tr>
+            <td><b>Components:</b></td>
+            <td>
+                            None
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Affects versions:</b></td>
+            <td>
+                            None
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Fix versions:</b></td>
+            <td>
+                            None
+                </td>
+    </tr>
+    
+    
+    </table>
+
+<br />
+<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" valign="top" width="20%">
+            <b>Type:</b>
+        </td>
+        <td bgcolor="#ffffff" valign="top"  width="30%" >
+            Meeting
+        </td>
+
+                    <td bgcolor="#f0f0f0">
+                <b>Priority:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap>
+                Medium
+            </td>
+            </tr>
+    <tr>
+                        <td bgcolor="#f0f0f0" valign="top" width="20%">
+                <b>Reporter:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top"  width="30%" >
+                                        
+                
+        
+            <a class="user-hover" rel="712020:b1874da5-4d5c-4541-b20f-4c58d1006f01"
+                id="word_reporter_712020:b1874da5-4d5c-4541-b20f-4c58d1006f01"
+                href="https://coexlancasteruniversity.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Ab1874da5-4d5c-4541-b20f-4c58d1006f01">
+                    Daniyal Arshaq Sudrajat
+                </a>
+
+                            </td>
+        
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Assignee:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap  width="30%" >
+                                        
+                
+        
+            <a class="user-hover" rel="712020:68d75bcf-a085-4ca8-b2a3-efd04d9db1dc"
+                id="word_assignee_712020:68d75bcf-a085-4ca8-b2a3-efd04d9db1dc"
+                href="https://coexlancasteruniversity.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3A68d75bcf-a085-4ca8-b2a3-efd04d9db1dc">
+                    Aslam Rizky Fadillah
+                </a>
+
+                            </td>
+            </tr>
+    	<tr>
+		<td bgcolor="#f0f0f0" width="20%">
+			<b>Resolution:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+                            Done
+                    </td>
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Votes:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+                0
+            </td>
+        
+    </tr>
+    
+        <tr>
+        <td bgcolor="#f0f0f0" width="20%">
+            <b>Labels:</b>
+        </td>
+        <td id="labels-10120-value" class="value" bgcolor="#ffffff" valign="top" colspan="3" nowrap>
+                            Meeting                    </td>
+    </tr>
+    
+    	<tr>
+        		<td bgcolor="#f0f0f0" width="20%"><b>Remaining Estimate:</b></td>
+        <td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Not Specified
+            		</td>
+    </tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Time Spent:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Not Specified
+            		</td>
+	</tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Original estimate:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Not Specified
+            		</td>
+    </tr>
+    
+    </table>
+
+
+
+    <br />
+
+    	<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+            
+
+        
+    
+
+
+    
+                        <tr>
+                <td bgcolor="#f0f0f0" width="20%" valign="top"><b>Rank:</b></td>
+                <td id="customfield_10019-10120-value" class="value" bgcolor="#ffffff" width="80%">      0|i0003y:v
+  </td>
+            </tr>
+                                <tr>
+                <td bgcolor="#f0f0f0" width="20%" valign="top"><b>Start date:</b></td>
+                <td id="customfield_10015-10120-value" class="value" bgcolor="#ffffff" width="80%">          <span title="18/Nov/26"><time datetime="2026-11-18">18/Nov/26</time></span>
+    </td>
+            </tr>
+                                <tr>
+                <td bgcolor="#f0f0f0" width="20%" valign="top"><b>Additional Assignees:</b></td>
+                <td id="customfield_10043-10120-value" class="value" bgcolor="#ffffff" width="80%"><div class="shorten" id="customfield_10043-field">
+                        <span class="tinylink">        <span class="user-hover" rel="eba002ed-61cb-4791-8d6d-3edbdbc3fa44" id="multiuser_cf_eba002ed-61cb-4791-8d6d-3edbdbc3fa44">Daniyal Arshaq Sudrajat</span></span>,                                 <span class="tinylink">        <span class="user-hover" rel="ug:07033f1e-5709-414d-92d8-f4efd63f2929" id="multiuser_cf_ug:07033f1e-5709-414d-92d8-f4efd63f2929">Deru Khairan Djuharianto</span></span>,                                 <span class="tinylink">        <span class="user-hover" rel="ug:1eb5f882-1b2f-4cf9-bbcb-d00156221d59" id="multiuser_cf_ug:1eb5f882-1b2f-4cf9-bbcb-d00156221d59">Rakha Fatih</span></span>,                                 <span class="tinylink">        <span class="user-hover" rel="ug:194b245f-fd53-439b-a10a-0ac42d1b1c5c" id="multiuser_cf_ug:194b245f-fd53-439b-a10a-0ac42d1b1c5c">Tahta Account</span></span>            </div>
+</td>
+            </tr>
+            </table>
+
+    <br/>
+
+    <table cellpadding="2" cellspacing="0" border="0" width="100%" align="center">
+    <tr>
+        <td bgcolor="#bbbbbb" width="1%" nowrap align="center">
+            &nbsp;<font color="#ffffff"><b>Description</b></font>&nbsp;
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    </table>
+
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td id="descriptionArea">
+            <p><b>NOTULENSI BIMBINGAN CAPSTONE / TUGAS AKHIR</b></p>
+
+
+
+<p><b>Kehadiran</b><br/>
+Aslam Rizky Fadillahm (103022330152) (QA)<br/>
+Rakha Fatih Athallah (103022300130) (FE)<br/>
+Daniyal Arshaq Sudrajat (103022330076) (UI/UX)<br/>
+Deru Khairan Djuharianto (103022300101 (BE + AI)<br/>
+M. Tahtafaiz Madani (103022300142) (SA)</p>
+
+
+
+<p><b>Waktu</b>: 18 November 2026, Jam 13.35-14.30</p>
+
+
+<p><b>Pengelolaan Data</b></p>
+
+<ul>
+	<li><b>Progres Elisitasi</b>: Mahasiswa baru memperbaiki 4 data Unit Layanan Disabilitas (ULD), sedangkan data mentah Qualtrics dari 156–157 kampus belum diinput.</li>
+	<li><b>Validasi Data</b>: Mahasiswa disarankan menyiapkan format tabel rapi dan meminta bantuan Mbak Amanda atau tim IDEA Hub untuk merapikan serta memvalidasi data mentah.</li>
+	<li><b>Struktur Database</b>: Sistem baru memisahkan menu Survei dan Profil Kampus, berbeda dengan sistem lama yang hanya menampilkan Detail Data Kampus.</li>
+	<li><b>Duplikasi Data</b>: Terdapat irisan data antara profil dan detail kampus pada bagian kategori disabilitas (seperti buta warna) serta fasilitas kampus.</li>
+</ul>
+
+
+
+<p><b>Mekanisme Akun</b></p>
+
+<ul>
+	<li><b>Status Akun</b>: Sebanyak 26 kampus sudah memiliki akun, sedangkan 131 dari 157 kampus yang terdata di sistem belum memiliki akun.</li>
+	<li><b>Alur Pendaftaran</b>: Pengelola kampus baru mendaftar di web, melakukan konfirmasi via WhatsApp ke admin, lalu menunggu persetujuan di dashboard admin.</li>
+	<li><b>Penautan Data</b>: Akun kampus yang baru disetujui admin dapat langsung ditautkan ke data kampus hasil survei yang sudah ada di database.</li>
+	<li><b>Keamanan Password</b>: Password bawaan data lama adalah password123; admin hanya bisa mereset password tanpa melihat isinya, dan halaman login perlu tombol lihat password.</li>
+</ul>
+
+
+
+<p><b>Pengembangan UI/UX</b></p>
+
+<ul>
+	<li><b>Sumber Kebutuhan</b>: Seluruh kebutuhan fitur (dashboard, pencarian kampus, perbandingan jurusan, dan detail kampus) mengacu pada tim IDEA Hub tanpa perlu wawancara ke kampus.</li>
+	<li><b>Arsitektur Informasi</b>: Dosen pembimbing meminta mahasiswa memprioritaskan perbaikan Information Architecture karena palet warna saat ini sudah memadai.</li>
+	<li><b>Representasi Visual</b>: Informasi fasilitas disabilitas (seperti perangkat AAC) wajib menggunakan ikon universal yang representatif, bukan sekadar teks atau foto spesifik kampus.</li>
+	<li><b>Rekomendasi Desain</b>: Mahasiswa harus aktif memberikan saran desain UI/UX terbaik kepada tim IDEA Hub sebagai bagian dari proses elisitasi kebutuhan.</li>
+</ul>
+
+
+
+<p><b>Penyusunan Proposal</b></p>
+
+<ul>
+	<li><b>Dokumen Awal</b>: Dokumen elisitasi telah dikumpulkan 1 rangkap di meja Pak Aaz, sedangkan dokumen literature review masih perlu dilengkapi.</li>
+	<li><b>Proporsi Masalah</b>: Bab 1 harus memetakan dua fokus utama, yakni 40% perbaikan website IDEA Hub lama dan 60% pengembangan fitur baru berupa plugin/ekstensi serta chatbot LLM.</li>
+	<li><b>Struktur Bab</b>: Pemilihan serta perbandingan metode penyelesaian dibahas pada Bab 1 dan Bab 2, sedangkan Bab 3 menerapkan metode terpilih sesuai kajian ilmiah.</li>
+	<li><b>Jadwal Penelitian</b>: Rencana kegiatan di Bab 1 disusun mengikuti siklus SDLC (mulai dari Plan Agustus, Design November, hingga Implementasi Oktober tahun depan).</li>
+	<li><b>Dokumen Administrasi</b>: Penjelasan teknis terkait dokumen proposal ED1 dan ED2 akan dikoordinasikan langsung bersama dosen pembimbing 1 (Pak Aaz).</li>
+</ul>
+
+
+
+<p><b>Pembagian Peran</b></p>
+
+<ul>
+	<li><b>Ketentuan Judul</b>: Judul proposal wajib mencakup aspek perbaikan dan pengembangan sistem serta mencantumkan metode spesifik sesuai peran masing-masing (bukan Full Stack).</li>
+	<li><b>Peran QA</b>: <a href="https://coexlancasteruniversity.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3A68d75bcf-a085-4ca8-b2a3-efd04d9db1dc" class="user-hover" rel="712020:68d75bcf-a085-4ca8-b2a3-efd04d9db1dc" data-account-id="712020:68d75bcf-a085-4ca8-b2a3-efd04d9db1dc" accountid="712020:68d75bcf-a085-4ca8-b2a3-efd04d9db1dc" rel="noreferrer">Aslam Rizky Fadillah</a> berfokus pada metode pengujian fungsional dan non-fungsional (seperti white-box, black-box, unit testing, performa, dan keamanan).</li>
+	<li><b>Peran UI/UX</b>: <a href="https://coexlancasteruniversity.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Ab1874da5-4d5c-4541-b20f-4c58d1006f01" class="user-hover" rel="712020:b1874da5-4d5c-4541-b20f-4c58d1006f01" data-account-id="712020:b1874da5-4d5c-4541-b20f-4c58d1006f01" accountid="712020:b1874da5-4d5c-4541-b20f-4c58d1006f01" rel="noreferrer">Daniyal Arshaq Sudrajat</a>  harus menggunakan metode seperti Design Thinking atau UCD guna menerapkan standar aksesibilitas web seperti WCAG Level AA.</li>
+	<li><b>Peran Front-End</b>: <a href="https://coexlancasteruniversity.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Aeca72469-a8f8-4006-b5b4-95f8bed6db40" class="user-hover" rel="712020:eca72469-a8f8-4006-b5b4-95f8bed6db40" data-account-id="712020:eca72469-a8f8-4006-b5b4-95f8bed6db40" accountid="712020:eca72469-a8f8-4006-b5b4-95f8bed6db40" rel="noreferrer">Rakha Fatih</a>  diarahkan memperbarui kajian pustaka dan menghubungkan metode Front-End (seperti PWA, Next.js, atau MVC/MVVM) dengan pengalaman pengguna dan WCAG.</li>
+	<li><b>Peran Back-End</b>: <a href="https://coexlancasteruniversity.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Af76906c9-6460-4d75-a817-6eb0d3a2bb42" class="user-hover" rel="712020:f76906c9-6460-4d75-a817-6eb0d3a2bb42" data-account-id="712020:f76906c9-6460-4d75-a817-6eb0d3a2bb42" accountid="712020:f76906c9-6460-4d75-a817-6eb0d3a2bb42" rel="noreferrer">Deru Khairan Djuharianto</a>  berfokus pada arsitektur semi-monolith, WebSocket, RESTful API, NestJS, atau Python FastAPI untuk chatbot/ekstensi berdasarkan analisis NFR (beban CPU dan scalability).</li>
+</ul>
+
+
+
+<p><b>Tindak Lanjut</b></p>
+
+<ul>
+	<li><b>Persetujuan SIPPROP</b>: Dosen pembimbing akan menyetujui pengajuan pembimbing 2 pada sistem Siprop untuk 3 mahasiswa yang belum terverifikasi.</li>
+	<li><b>Konfirmasi Peran</b>: <a href="https://coexlancasteruniversity.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Aeca72469-a8f8-4006-b5b4-95f8bed6db40" class="user-hover" rel="712020:eca72469-a8f8-4006-b5b4-95f8bed6db40" data-account-id="712020:eca72469-a8f8-4006-b5b4-95f8bed6db40" accountid="712020:eca72469-a8f8-4006-b5b4-95f8bed6db40" rel="noreferrer">Rakha Fatih</a>  dan <a href="https://coexlancasteruniversity.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Af76906c9-6460-4d75-a817-6eb0d3a2bb42" class="user-hover" rel="712020:f76906c9-6460-4d75-a817-6eb0d3a2bb42" data-account-id="712020:f76906c9-6460-4d75-a817-6eb0d3a2bb42" accountid="712020:f76906c9-6460-4d75-a817-6eb0d3a2bb42" rel="noreferrer">Deru Khairan Djuharianto</a>  perlu mengonfirmasi pemisahan peran Front-End dan Back-End pada proposal kepada Pak Aaz.</li>
+	<li><b>Bimbingan Berikutnya</b>: Pertemuan bimbingan selanjutnya dijadwalkan secara luring (offline) pada bulan depan menyesuaikan jadwal magang mahasiswa.</li>
+</ul>
+
+            <br/>
+        </td>
+    </tr>
+    </table>
+
+Generated at Fri Dec 04 15:13:04 UTC 2026 by Daniyal Arshaq Sudrajat using Jira 1001.0.0-SNAPSHOT#100298-rev:46831ff5698f6e11eac9cb4841e4f2b84df2f950.
+
+</body>
+</html>

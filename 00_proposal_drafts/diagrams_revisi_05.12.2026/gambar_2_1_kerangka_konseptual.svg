@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 1060" width="1040" height="1060">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrow-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <rect width="1040" height="1060" fill="#ffffff"/>
+
+  <!-- Box 1 -->
+  <rect x="40" y="24" width="760" height="122" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.8"/>
+  <text x="420" y="54" text-anchor="middle" font-size="15.5" font-weight="700" fill="#0f172a">Kondisi Awal &amp; Celah Empiris</text>
+  <text x="420" y="80" text-anchor="middle" font-size="13.5" fill="#334155">Kesenjangan transparansi informasi kampus inklusif, keterbatasan website IDEA Hub awal,</text>
+  <text x="420" y="100" text-anchor="middle" font-size="13.5" fill="#334155">dan rendahnya aksesibilitas situs kampus tujuan (85,4% belum aksesibel)</text>
+  <text x="420" y="122" text-anchor="middle" font-size="12.5" fill="#475569">([4], [5], [7], [8], [13], [14], [15], Elisitasi Mitra &amp; ULD)</text>
+
+  <!-- Arrow 1->2 -->
+  <line x1="420" y1="146" x2="420" y2="204" stroke="#334155" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <text x="434" y="180" font-size="12.5" fill="#334155">Memicu pemahaman konteks penggunaan [4], [5], [7], [8], [22]</text>
+
+  <!-- Box 2 -->
+  <rect x="40" y="208" width="760" height="122" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.8"/>
+  <text x="420" y="238" text-anchor="middle" font-size="15.5" font-weight="700" fill="#0f172a">Konteks Penggunaan &amp; Kebutuhan Lintas Disabilitas</text>
+  <text x="420" y="264" text-anchor="middle" font-size="13.5" fill="#334155">ISO 9241-210:2019 Prinsip 5.2, 5.3, &amp; 5.7 (Kolaborasi Multidisiplin)</text>
+  <text x="420" y="285" text-anchor="middle" font-size="13.5" fill="#334155">Calon Mahasiswa (Sensorik/Buta Warna, Motorik, Kognitif), Orang Tua/Wali, ULD, &amp; Tim IDEA</text>
+  <text x="420" y="307" text-anchor="middle" font-size="12.5" fill="#475569">([8], [16], [17], [18], [22])</text>
+
+  <!-- Arrow 2->3 -->
+  <line x1="420" y1="330" x2="420" y2="388" stroke="#334155" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <text x="434" y="364" font-size="12.5" fill="#334155">Menurunkan spesifikasi IA &amp; antarmuka (Menjawab RM 1) [16]–[18], [22]</text>
+
+  <!-- Box 3 -->
+  <rect x="40" y="392" width="760" height="178" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="420" y="423" text-anchor="middle" font-size="15.5" font-weight="700" fill="#1e3a8a">Intervensi Perancangan Antarmuka &amp; Arsitektur Informasi (RM 1)</text>
+  <text x="64" y="453" font-size="13.3" fill="#1e293b">1. Restrukturisasi IA Semantik (Universitas → Fakultas → Prodi) &amp; Ikon Universal [4], [5], [7], [16]</text>
+  <text x="64" y="479" font-size="13.3" fill="#1e293b">2. Inclusive Design System WCAG 2.2 AA By Design (Jaga Palet Identitas &amp; 100% Legacy) [9]–[13]</text>
+  <text x="64" y="505" font-size="13.3" fill="#1e293b">3. Adaptasi Multimodal Non-Destruktif Terpadu: Panel Navbar Web &amp; Ekstensi Peramban IDEA</text>
+  <text x="82" y="527" font-size="12.8" fill="#334155">(Palet Buta Warna, Kontrol Kecepatan Pembaca Teks, Non-Intrusif SC 2.4.11, Reset 1-Klik)</text>
+  <text x="420" y="551" text-anchor="middle" font-size="12.5" fill="#1e40af">([13], [14], [15], [17], [18], [19])</text>
+
+  <!-- Arrow 3->4 -->
+  <line x1="420" y1="570" x2="420" y2="628" stroke="#334155" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <text x="434" y="596" font-size="12.3" fill="#334155">Divalidasi teknis &amp; partisipatif (Menjawab RM 2)</text>
+  <text x="434" y="613" font-size="12" fill="#475569">[10], [12], [13], [19], [20]</text>
+
+  <!-- Box 4 -->
+  <rect x="40" y="632" width="760" height="170" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.8"/>
+  <text x="420" y="662" text-anchor="middle" font-size="15.5" font-weight="700" fill="#0f172a">Evaluasi Triangulasi Hibrida &amp; Iterasi Perbaikan (RM 2)</text>
+  <text x="420" y="685" text-anchor="middle" font-size="13" fill="#475569">ISO 9241-210:2019 Prinsip 5.4, 5.5, &amp; 5.6 (Whole UX)</text>
+  <text x="64" y="714" font-size="13.2" fill="#1e293b">1. Audit Desain WCAG 2.2 AA (Stark/A11y + Manual) Web &amp; Ekstensi + Cek Non-Regresi [10], [12], [13]</text>
+  <text x="64" y="740" font-size="13.2" fill="#1e293b">2. Task-Based Usability Testing 6 Tugas (termasuk SR Walkthrough) + Mitigasi Kelelahan [19], [22]</text>
+  <text x="64" y="766" font-size="13.2" fill="#1e293b">3. Pengukuran SUS Baku (&gt; 70 / Good) &amp; UEQ 6 Dimensi (&gt; +0,80) — PwD vs Wali [19], [20], [23], [24]</text>
+  <text x="420" y="789" text-anchor="middle" font-size="12.5" fill="#475569">(Iterasi 2 untuk perbaikan isu Severity 3–4 &amp; Iteration Change Log)</text>
+
+  <!-- Feedback Loop Arrow 4 -> 3 -->
+  <path d="M 800 717 L 856 717 L 856 481 L 804 481" fill="none" stroke="#1d4ed8" stroke-width="2.2" marker-end="url(#arrow-accent)"/>
+  <text x="870" y="576" font-size="12.8" font-weight="700" fill="#1e3a8a">Iterasi perbaikan</text>
+  <text x="870" y="594" font-size="12.8" font-weight="700" fill="#1e3a8a">desain</text>
+  <text x="870" y="616" font-size="12.2" fill="#475569">(ISO 9241-210</text>
+  <text x="870" y="633" font-size="12.2" fill="#475569">Klausul 5.5)</text>
+  <text x="870" y="652" font-size="12.2" fill="#475569">[19], [22]</text>
+
+  <!-- Arrow 4->5 -->
+  <line x1="420" y1="802" x2="420" y2="860" stroke="#334155" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <text x="434" y="837" font-size="12.5" fill="#334155">Menghasilkan luaran terverifikasi [12], [19], [20], [22]</text>
+
+  <!-- Box 5 -->
+  <rect x="40" y="864" width="760" height="162" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+  <text x="420" y="896" text-anchor="middle" font-size="15.5" font-weight="700" fill="#14532d">Luaran Tervalidasi &amp; Terukur (Ekosistem IDEA Hub)</text>
+  <text x="420" y="924" text-anchor="middle" font-size="13.5" fill="#1e293b">Inclusive Design System, Prototipe Interaktif Website &amp; Ekstensi Aksesibilitas IDEA,</text>
+  <text x="420" y="947" text-anchor="middle" font-size="13.5" fill="#1e293b">serta Accessibility Design Handoff Guidelines bagi Tim Pengembang &amp; SDM Mitra IDEA Hub</text>
+  <text x="420" y="974" text-anchor="middle" font-size="13" font-weight="600" fill="#166534">Target: 0 Error Kritis Desain • 100% Non-Regresi • TCR ≥ 80% • SUS &gt; 70 • UEQ &gt; +0,80</text>
+  <text x="420" y="1002" text-anchor="middle" font-size="12.5" fill="#334155">Mendukung kemandirian calon mahasiswa disabilitas &amp; orang tua/wali memilih kampus inklusif</text>
+</svg>

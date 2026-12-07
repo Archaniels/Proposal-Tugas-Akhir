@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 780" width="1240" height="780">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309"/>
+    </marker>
+  </defs>
+  <rect width="1240" height="780" fill="#ffffff"/>
+
+  <!-- TOP BANNER: ALUR KERJA TIM CAPSTONE -->
+  <rect x="24" y="18" width="1192" height="232" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+  <rect x="24" y="18" width="1192" height="36" rx="10" fill="#1e293b"/>
+  <rect x="24" y="42" width="1192" height="12" fill="#1e293b"/>
+  <text x="620" y="42" text-anchor="middle" font-size="14.5" font-weight="700" fill="#ffffff">ALUR KERJA TERINTEGRASI LINTAS PERAN TIM CAPSTONE EKOSISTEM IDEA HUB</text>
+
+  <!-- Block 1: SA -->
+  <rect x="48" y="76" width="248" height="148" rx="6" fill="#ffffff" stroke="#475569" stroke-width="1.8"/>
+  <rect x="48" y="76" width="248" height="32" rx="6" fill="#e2e8f0"/>
+  <rect x="48" y="98" width="248" height="10" fill="#e2e8f0"/>
+  <text x="172" y="97" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">1. System Analyst (SA)</text>
+  <text x="172" y="128" text-anchor="middle" font-size="12.5" fill="#334155">Requirement Gathering</text>
+  <text x="172" y="147" text-anchor="middle" font-size="12" fill="#475569">(Wawancara Mitra/ULD, Observasi,</text>
+  <text x="172" y="164" text-anchor="middle" font-size="12" fill="#475569">Analisis Fishbone, &amp; Pemodelan)</text>
+  <line x1="64" y1="180" x2="280" y2="180" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="172" y="200" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Keluaran: Dokumen FR, NFR,</text>
+  <text x="172" y="216" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">&amp; Linimasa Tim</text>
+
+  <!-- Arrow SA -> UI/UX -->
+  <line x1="296" y1="150" x2="344" y2="150" stroke="#1d4ed8" stroke-width="2.4" marker-end="url(#arr-blue)"/>
+
+  <!-- Block 2: UI/UX (HIGHLIGHTED FOCUS!) -->
+  <rect x="348" y="70" width="276" height="160" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="3"/>
+  <rect x="348" y="70" width="276" height="36" rx="6" fill="#1d4ed8"/>
+  <rect x="348" y="96" width="276" height="10" fill="#1d4ed8"/>
+  <text x="486" y="93" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff">2. UI/UX Designer (FOKUS TA INI)</text>
+  <text x="486" y="127" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1e3a8a">Siklus UCD ISO 9241-210:2019</text>
+  <text x="486" y="147" text-anchor="middle" font-size="12" fill="#1e293b">Perancangan IA, Design System WCAG 2.2 AA,</text>
+  <text x="486" y="164" text-anchor="middle" font-size="12" fill="#1e293b">Prototipe Web &amp; Ekstensi + Evaluasi Pengguna</text>
+  <line x1="364" y1="181" x2="608" y2="181" stroke="#93c5fd" stroke-width="1.2"/>
+  <text x="486" y="201" text-anchor="middle" font-size="12" font-weight="700" fill="#1e3a8a">Keluaran: Mockup/Prototipe Terverifikasi,</text>
+  <text x="486" y="218" text-anchor="middle" font-size="12" font-weight="700" fill="#1e3a8a">Design System, &amp; A11y Handoff</text>
+
+  <!-- Arrow UI/UX -> FE/BE -->
+  <line x1="624" y1="150" x2="672" y2="150" stroke="#1d4ed8" stroke-width="2.4" marker-end="url(#arr-blue)"/>
+
+  <!-- Block 3: FE & BE (Parallel) -->
+  <rect x="676" y="76" width="256" height="148" rx="6" fill="#ffffff" stroke="#475569" stroke-width="1.8"/>
+  <rect x="676" y="76" width="256" height="32" rx="6" fill="#e2e8f0"/>
+  <rect x="676" y="98" width="256" height="10" fill="#e2e8f0"/>
+  <text x="804" y="97" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">3. Frontend &amp; Backend (Paralel)</text>
+  <!-- Two parallel sub-blocks inside Block 3 -->
+  <rect x="688" y="116" width="112" height="58" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="744" y="135" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">Frontend (FE)</text>
+  <text x="744" y="151" text-anchor="middle" font-size="10.8" fill="#475569">UI Web, WCAG,</text>
+  <text x="744" y="165" text-anchor="middle" font-size="10.8" fill="#475569">&amp; Ekstensi Klien</text>
+
+  <rect x="808" y="116" width="112" height="58" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="864" y="135" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">Backend (BE)</text>
+  <text x="864" y="151" text-anchor="middle" font-size="10.8" fill="#475569">API SaaS, DB,</text>
+  <text x="864" y="165" text-anchor="middle" font-size="10.8" fill="#475569">&amp; Chatbot RAG</text>
+
+  <text x="804" y="198" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Keluaran: Platform IDEA Hub</text>
+  <text x="804" y="214" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">&amp; Ekstensi Terintegrasi</text>
+
+  <!-- Arrow FE/BE -> QA -->
+  <line x1="932" y1="150" x2="974" y2="150" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- Block 4: QA -->
+  <rect x="978" y="76" width="216" height="148" rx="6" fill="#ffffff" stroke="#475569" stroke-width="1.8"/>
+  <rect x="978" y="76" width="216" height="32" rx="6" fill="#e2e8f0"/>
+  <rect x="978" y="98" width="216" height="10" fill="#e2e8f0"/>
+  <text x="1086" y="97" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">4. Quality Assurance (QA)</text>
+  <text x="1086" y="128" text-anchor="middle" font-size="12.2" fill="#334155">Pengujian Fungsional, Regresi,</text>
+  <text x="1086" y="146" text-anchor="middle" font-size="12.2" fill="#334155">ISO/IEC 25010 &amp; Audit WCAG</text>
+  <text x="1086" y="164" text-anchor="middle" font-size="12" fill="#475569">(Produksi / Staging)</text>
+  <line x1="994" y1="180" x2="1178" y2="180" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="1086" y="200" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Keluaran: RTM, Laporan Cacat,</text>
+  <text x="1086" y="216" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">&amp; Rekomendasi Rilis</text>
+
+  <!-- CONNECTOR CALLOUT FROM BLOCK 2 TO DETAIL SECTION -->
+  <path d="M 348 230 L 32 292" stroke="#1d4ed8" stroke-width="1.6" stroke-dasharray="6,4"/>
+  <path d="M 624 230 L 1208 292" stroke="#1d4ed8" stroke-width="1.6" stroke-dasharray="6,4"/>
+  <line x1="486" y1="230" x2="486" y2="288" stroke="#1d4ed8" stroke-width="2.4" marker-end="url(#arr-blue)"/>
+  <rect x="500" y="253" width="246" height="24" rx="4" fill="#dbeafe"/>
+  <text x="623" y="269" text-anchor="middle" font-size="12" font-weight="700" fill="#1e3a8a">Rincian Blok Fokus Peran UI/UX</text>
+
+  <!-- BOTTOM CONTAINER: DETAIL BLOK FOKUS UI/UX -->
+  <rect x="24" y="292" width="1192" height="468" rx="10" fill="#f8fbff" stroke="#1d4ed8" stroke-width="2.4" stroke-dasharray="8,5"/>
+  <rect x="24" y="292" width="1192" height="38" rx="8" fill="#dbeafe"/>
+  <rect x="24" y="318" width="1192" height="12" fill="#dbeafe"/>
+  <text x="620" y="317" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1e3a8a">DETAIL METODOLOGI PERAN UI/UX — SIKLUS USER-CENTERED DESIGN (ISO 9241-210:2019)</text>
+
+  <!-- INPUT STRIP -->
+  <rect x="48" y="346" width="1144" height="38" rx="5" fill="#ffffff" stroke="#64748b" stroke-width="1.4"/>
+  <text x="620" y="370" text-anchor="middle" font-size="12.5" fill="#0f172a">
+    <tspan font-weight="700">Masukan (Input):</tspan> Dokumen FR &amp; NFR (SA) • Hasil Elisitasi Mitra &amp; ULD • Dataset Survei 156 Kampus • 7 Layar Legacy &amp; Plugin Awal • Persetujuan Etik &amp; Akses Partisipan
+  </text>
+
+  <!-- Down arrow from input to 4 stages -->
+  <line x1="176" y1="384" x2="176" y2="414" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arr-blue)"/>
+
+  <!-- 4 MAIN UCD BLOCKS (HORIZONTAL) -->
+  <!-- Stage 1 -->
+  <rect x="48" y="418" width="260" height="214" rx="6" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.8"/>
+  <rect x="48" y="418" width="260" height="36" rx="5" fill="#1e40af"/>
+  <rect x="48" y="444" width="260" height="10" fill="#1e40af"/>
+  <text x="178" y="441" text-anchor="middle" font-size="12.8" font-weight="700" fill="#ffffff">Tahap 1: Context of Use (Kl. 7.2)</text>
+  <text x="62" y="476" font-size="12" fill="#1e293b">• Audit baseline 7 layar legacy</text>
+  <text x="62" y="495" font-size="12" fill="#1e293b">  &amp; tinjauan plugin awal IDEA Hub</text>
+  <text x="62" y="516" font-size="12" fill="#1e293b">• Riset kontekstual 3D (fisik,</text>
+  <text x="62" y="535" font-size="12" fill="#1e293b">  sosial, teknis) lintas disabilitas</text>
+  <text x="62" y="556" font-size="12" fill="#1e293b">• Praproses 8–10 kampus sampel</text>
+  <line x1="62" y1="574" x2="294" y2="574" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="62" y="594" font-size="11.8" font-weight="700" fill="#1e3a8a">Output:</text>
+  <text x="62" y="612" font-size="11.8" fill="#334155">User Personas &amp; As-Is Journey Map</text>
+
+  <!-- Arrow 1->2 -->
+  <line x1="308" y1="525" x2="340" y2="525" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arr-blue)"/>
+
+  <!-- Stage 2 -->
+  <rect x="344" y="418" width="260" height="214" rx="6" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.8"/>
+  <rect x="344" y="418" width="260" height="36" rx="5" fill="#1e40af"/>
+  <rect x="344" y="444" width="260" height="10" fill="#1e40af"/>
+  <text x="474" y="441" text-anchor="middle" font-size="12.8" font-weight="700" fill="#ffffff">Tahap 2: User Requirements (Kl. 7.3)</text>
+  <text x="358" y="476" font-size="12" fill="#1e293b">• Penurunan FR/NFR ke kebutuhan</text>
+  <text x="358" y="495" font-size="12" fill="#1e293b">  antarmuka Web &amp; Ekstensi IDEA</text>
+  <text x="358" y="516" font-size="12" fill="#1e293b">• Restrukturisasi IA (Univ→Prodi)</text>
+  <text x="358" y="535" font-size="12" fill="#1e293b">• 6 profil disabilitas, ikon universal,</text>
+  <text x="358" y="554" font-size="12" fill="#1e293b">  &amp; verifikasi 3 tingkat (Non-Regresi)</text>
+  <line x1="358" y1="574" x2="590" y2="574" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="358" y="594" font-size="11.8" font-weight="700" fill="#1e3a8a">Output:</text>
+  <text x="358" y="612" font-size="11.8" fill="#334155">Spesifikasi IA, Task Flows, &amp; Lo-Fi</text>
+
+  <!-- Arrow 2->3 -->
+  <line x1="604" y1="525" x2="636" y2="525" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arr-blue)"/>
+
+  <!-- Stage 3 -->
+  <rect x="640" y="418" width="260" height="214" rx="6" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.8"/>
+  <rect x="640" y="418" width="260" height="36" rx="5" fill="#1e40af"/>
+  <rect x="640" y="444" width="260" height="10" fill="#1e40af"/>
+  <text x="770" y="441" text-anchor="middle" font-size="12.8" font-weight="700" fill="#ffffff">Tahap 3: Design Solutions (Kl. 7.4)</text>
+  <text x="654" y="476" font-size="12" fill="#1e293b">• Inclusive Design System (Figma</text>
+  <text x="654" y="495" font-size="12" fill="#1e293b">  Variables WCAG 2.2 AA; jaga palet)</text>
+  <text x="654" y="516" font-size="12" fill="#1e293b">• Hi-Fi Prototype Website (1440/360)</text>
+  <text x="654" y="535" font-size="12" fill="#1e293b">• Antarmuka Ekstensi Non-Destruktif</text>
+  <text x="654" y="554" font-size="12" fill="#1e293b">• Anotasi A11y &amp; Reading-Order Doc</text>
+  <line x1="654" y1="574" x2="886" y2="574" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="654" y="594" font-size="11.8" font-weight="700" fill="#1e3a8a">Output:</text>
+  <text x="654" y="612" font-size="11.8" fill="#334155">Design System &amp; Prototipe Web+Ekstensi</text>
+
+  <!-- Arrow 3->4 -->
+  <line x1="900" y1="525" x2="932" y2="525" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arr-blue)"/>
+
+  <!-- Stage 4 -->
+  <rect x="936" y="418" width="256" height="214" rx="6" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.8"/>
+  <rect x="936" y="418" width="256" height="36" rx="5" fill="#1e40af"/>
+  <rect x="936" y="444" width="256" height="10" fill="#1e40af"/>
+  <text x="1064" y="441" text-anchor="middle" font-size="12.8" font-weight="700" fill="#ffffff">Tahap 4: Evaluate Designs (Kl. 7.5)</text>
+  <text x="950" y="476" font-size="12" fill="#1e293b">• Review Mitra &amp; Dry-Run (1–2 rekan)</text>
+  <text x="950" y="495" font-size="12" fill="#1e293b">• Audit Desain WCAG 2.2 AA (Stark/</text>
+  <text x="950" y="514" font-size="12" fill="#1e293b">  A11y + Manual) &amp; Cek Non-Regresi</text>
+  <text x="950" y="535" font-size="12" fill="#1e293b">• UT 6 Tugas (8–10 PwD + 2–3 Wali)</text>
+  <text x="950" y="554" font-size="12" fill="#1e293b">• Ukur SUS (&gt;70) &amp; UEQ (&gt;+0,80)</text>
+  <line x1="950" y1="574" x2="1178" y2="574" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="950" y="594" font-size="11.8" font-weight="700" fill="#1e3a8a">Verifikasi Target:</text>
+  <text x="950" y="612" font-size="11.8" fill="#334155">0 Error Kritis, TCR ≥ 80%, Iterasi 2</text>
+
+  <!-- ITERATION FEEDBACK ARROW (Stage 4 -> Stage 3) -->
+  <path d="M 1014 632 L 1014 668 L 770 668 L 770 636" fill="none" stroke="#b45309" stroke-width="2" marker-end="url(#arr-amber)"/>
+  <rect x="794" y="655" width="204" height="24" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="1"/>
+  <text x="896" y="671" text-anchor="middle" font-size="11.5" font-weight="700" fill="#92400e">Iterasi 2: Perbaikan Severity 3–4</text>
+
+  <!-- OUTPUT BAR FROM STAGE 4 -->
+  <line x1="1120" y1="632" x2="1120" y2="698" stroke="#15803d" stroke-width="2.2" marker-end="url(#arr)"/>
+  <rect x="48" y="702" width="1144" height="42" rx="6" fill="#f0fdf4" stroke="#15803d" stroke-width="1.8"/>
+  <text x="620" y="728" text-anchor="middle" font-size="12.8" fill="#14532d">
+    <tspan font-weight="700">Keluaran Akhir UI/UX (Diserahkan ke Blok 3 FE/BE &amp; Blok 4 QA):</tspan> Inclusive Design System WCAG 2.2 AA • Prototipe Interaktif Web &amp; Ekstensi IDEA • Accessibility Design Handoff Guidelines
+  </text>
+</svg>
